@@ -1,3 +1,7 @@
+### How Placeholders work
+
+***
+
 Placeholders are strings that you can add into the message to say where for example a username or server name has to come. An example of a message with a placeholder is `The player is on the %sender_name% server.`. In this message, the `%sender_name%` will be replaced with the name of the server where the player currently is on.
 
 ### Placeholders for Bungee Chat 1.0
