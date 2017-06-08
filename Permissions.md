@@ -1,4 +1,4 @@
-## List of permission for Bungee Chat 2
+## List of permissions for Bungee Chat 2
 
 **Administrative Commands:**
 
