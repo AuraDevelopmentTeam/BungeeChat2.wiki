@@ -1,9 +1,7 @@
-### How Placeholders work
+## How Placeholders work
 Placeholders are strings that you can add into the message to say where for example a username or server name has to come. An example of a message with a placeholder is `The player is on the %sender_name% server.`. In this message, the `%sender_name%` will be replaced with the name of the server where the player currently is on.
 
-***
-
-### Placeholders for Bungee Chat 1.3
+## Placeholders for Bungee Chat 1.3
 In Bungee Chat 1.3 the following placeholders are usable in messages:
 
 * **%name%:** This gives the username of the player.
@@ -40,9 +38,8 @@ In Bungee Chat 1.3 the following placeholders are also usable in both messages a
 * **%day%:** This gives current day.
 * **%month%:** This gives current month.
 
-***
 
-### Placeholders for Bungee Chat 1.1 and 1.2
+## Placeholders for Bungee Chat 1.1 and 1.2
 In Bungee Chat 1.1 and 1.2 the following placeholders are usable in messages:
 
 * **%player:** This gives the username of the player.
@@ -63,8 +60,7 @@ In Bungee Chat 1.1 and 1.2 the following placeholders are usable in formats:
 * **%target_prefix:** This gives the prefix of the target.
 * **%target_uuid:** This gives the UUID of the target.
 
-***
-### Placeholders for Bungee Chat 1.0
+## Placeholders for Bungee Chat 1.0
 In Bungee Chat 1.0 the following placeholders are usable:
 
 * **%message:** This gives the message that the sender sends.
@@ -76,5 +72,3 @@ In Bungee Chat 1.0 the following placeholders are usable:
 * **%sprefix:** This will give the prefix of the sender.
 * **%tprefix:** This will give the prefix of the target.
 * **%command:** Gives the command in the incorrect usage message.
-
-***
