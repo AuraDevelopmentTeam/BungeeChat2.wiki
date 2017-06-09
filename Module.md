@@ -18,7 +18,7 @@ Um ein Modul zu (de-)aktivieren, änderen einfach dien Schlüssel `enabled` des 
 
 **Lokaler Chat *(Local Chatting)*** - Du möchtest ein einheitliches Format für alle Server? Dann ist der lokale Chat genau richtig für dich!
 
-**Betreten- und Verlassen-Nachrichten (Join and Leave Messages)*** - Lass es jeden mitbekommen, wenn ein Spieler das Netzwerk betritt oder verlässt, mit dem Betreten- und Verlassen-Modul!
+**Betreten- und Verlassen-Nachrichten *(Join and Leave Messages)*** - Lass es jeden mitbekommen, wenn ein Spieler das Netzwerk betritt oder verlässt, mit dem Betreten- und Verlassen-Modul!
 
 **Serverwechselnachrichten *(Server Switch Messages)*** - Du möchtest wissen, wohin deine Spieler im Netzwerk gehen? Dieses Modul macht genau das!
 
