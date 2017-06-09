@@ -14,7 +14,7 @@ To disable (or enable) a module simply change the `enabled` key of that module's
 
 **HelpOp** – Want your players to ask for help server-wide? Just enable this module to make that possible!
 
-**Player Muting** – Mute those annoying users permanently or just for a certain amount of time. 
+**Player Muting** – Mute those annoying users permanently or just for a certain amount of time. *(This module gets deactivated automatically when Bungee Ban is detected on the server to prevent conflicts.)*
 
 **Local Chatting** – Want one and the same local chat for every server? Than the local chat module is what you are looking for!
 
