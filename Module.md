@@ -10,10 +10,9 @@ Um ein Modul zu (de-)aktivieren, änderen einfach dien Schlüssel `enabled` des 
 
 **Teamchat *(Staff Chatting)*** -  Du möchtest nicht, dass Nutzer deine Diskussionen ingame sehen können? Nutze das Teamchatmodul, um mit deinen Teammitglieder zu schreiben.
 
-**Staff Chatting** – Don’t want players to see your discussions in-game? Use the Staff Chat module to talk privately with your colleague staff members.
+**Rundfunk *(Broadcasting)*** - Du möchtest eine Rundfunknachricht schreiben, die besser aussieht als die von BungeeCord? Nutze das Rundfunkmodul. Du kannst die die Platzhalter verwenden und viel mehr!
 
-**Broadcasting** – Want a broadcast that looks more fancy than the one build in into BungeeCord itself? Use the broadcasting module! It always you to use awesome placeholders and much more!
-
+<!--
 **HelpOp** – Want your players to ask for help server-wide? Just enable this module to make that possible!
 
 **Player Muting** – Mute those annoying users permanently or just for a certain amount of time. 
@@ -26,3 +25,4 @@ Um ein Modul zu (de-)aktivieren, änderen einfach dien Schlüssel `enabled` des 
 Ignoring – Don’t want those stupid players to message you? Ignore them using the ignore system. 
 
 **Spy** - Don't trust your players and want to see what they message to each other? Than the Spy module is just what you need! It gives you the option to spy private messages using SocialSpy, but also to oversee every Local Chat at once using the LocalSpy.
+-->
