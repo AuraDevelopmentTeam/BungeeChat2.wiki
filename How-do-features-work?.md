@@ -22,3 +22,5 @@ To disable (or enable) a feature simply change the `enabled` key of that feature
 
 **Server Switch Messages** – Want to see where players are going on your network? This feature does exactly that!
 Ignoring – Don’t want those stupid players to message you? Ignore them using the ignore system. 
+
+**Spy** - Don't trust your players and want to see what they message to each other? Than the Spy feature is just what you need! It gives you the option to spy private messages using SocialSpy, but also to oversee every Local Chat at once using the LocalSpy.
