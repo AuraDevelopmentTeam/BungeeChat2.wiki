@@ -1,4 +1,4 @@
-**Frequently used Pages**
+**Frequently Used Pages**
 
 * [Updating from Version 1](https://github.com/AuraDevelopmentTeam/BungeeChat2/wiki/Bungee-Chat-1)
 * [How features work](https://github.com/AuraDevelopmentTeam/BungeeChat2/wiki/Features)
