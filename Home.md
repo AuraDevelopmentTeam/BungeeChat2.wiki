@@ -10,6 +10,8 @@
 
 * [[Updaten van Bungee Chat 1]]
 * [[Onderdelen]]
+* [[Plaatsvervangers]]
+* [[Permissies]]
 * [[API|API-NL]]
 
 
