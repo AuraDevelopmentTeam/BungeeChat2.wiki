@@ -22,8 +22,6 @@ Um ein Modul zu (de-)aktivieren, änderen einfach dien Schlüssel `enabled` des 
 
 **Serverwechselnachrichten *(Server Switch Messages)*** - Du möchtest wissen, wohin deine Spieler im Netzwerk gehen? Dieses Modul macht genau das!
 
-<!--
-**Ignoring – Don’t want those stupid players to message you? Ignore them using the ignore system. 
+**Ignorieren *(Ignoring)*** – Du möchtest nicht, dass du ständig von nervenden Nutzern angeschrieben wirst? Ignoriere sie mit dem Ignoriersystem.
 
-**Spy** - Don't trust your players and want to see what they message to each other? Than the Spy module is just what you need! It gives you the option to spy private messages using SocialSpy, but also to oversee every Local Chat at once using the LocalSpy.
--->
+**Spionage *(Spy)*** - Du vertraust deinen Spielern nicht und möchtest sehen, was sie sich gegenseitig schreiben? Than ist das Spionagemodul was du brauchst. Es gibt dir die Möglichkeit private Nachrichten mit SocialSpy auszuspionieren, allerdings auch alle lokalen Chats mit LocalSpy zu überwachen.
