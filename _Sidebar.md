@@ -7,3 +7,9 @@
 **Snelle Navigatie (NL)**
 * [[Updaten van Bungee Chat 1]]
 * [[Onderdelen]] (Modules)
+
+**Schnelle Navigation (DE)
+* [[Updaten von Bungee Chat 1]]
+* [[Module]]
+* [[Platzhalter]]
+* [[Berechtigungen]]
