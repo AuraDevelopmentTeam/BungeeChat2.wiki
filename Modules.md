@@ -2,7 +2,7 @@ Modules (previously features) is a thing that makes Bungee Chat unique! If you g
 
 To disable (or enable) a module simply change the `enabled` key of that module's section. `false` means disabled and `true` means enabled. After changing your configuration you do not have to restart your whole server (as you had to do in Bungee Chat 1). You just simply reload using the `/bungeechat reload` command and Bungee Chat will do the rest.
 
-## List of modules in Bungee Chat 2
+## List of Modules in Bungee Chat 2
 
 **Private Messenger** – Send private messages to other users and reply to them using the awesome reply command! Don’t feel like getting messaged? That’s OK! Just use the message toggle command to toggle the messenger for you.
 
