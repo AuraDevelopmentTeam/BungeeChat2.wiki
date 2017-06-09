@@ -23,7 +23,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%uuid%` - Returns the UUID of the player.  
 `%servername%` - Returns the name of the server that the player is on.  
 `%serverip%` - Returns the IP of the server that the player is on.  
-`%muted_until%` - Returns the time that the player still is muted (if he or she is muted).  
+`%muted_until%` - Returns the timestamp of when the player will be unmuted (if he or she is muted).  
 
 **Multi-Player-Message Placeholders:**
 
@@ -35,7 +35,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%sender_uuid%` - Returns the UUID of the sender.  
 `%sender_servername%` - Returns the name of the server that the sender is on.  
 `%sender_serverip%` - Returns the IP of the server that the sender is on.  
-`%sender_muted_until%` - Returns the time that the sender still is muted (if he or she is muted).  
+`%sender_muted_until%` - Returns the timestamp of when the sender will be unmuted (if he or she is muted).  
 
 `%target_name%` - Returns the name of the target.  
 `%target_displayname%` - Returns the displayname of the target.  
@@ -45,7 +45,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%target_uuid%` - Returns the UUID of the target.  
 `%target_servername%` - Returns the name of the server that the target is on.  
 `%target_serverip%` - Returns the IP of the server that the target is on.  
-`%target_muted_until%` - Returns the time that the target still is muted (if he or she is muted).  
+`%target_muted_until%` - Returns the timestamp of when the target will be unmuted (if he or she is muted).  
 
 **Other Placeholders:**
 
