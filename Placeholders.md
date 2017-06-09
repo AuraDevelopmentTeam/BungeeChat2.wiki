@@ -50,3 +50,4 @@ Placeholders are strings that you can add into the message to say where for exam
 **Other Placeholders:**
 
 `%message%` - Returns the message that the player has send. This will only work in most of the formats!
+`%command%` - Returns the right command format for in the Incorrect Usage Message.
