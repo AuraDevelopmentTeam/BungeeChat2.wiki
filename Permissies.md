@@ -1,6 +1,8 @@
 ## Hoe stel je permissies in
 
-Als je geen plugin geïnstalleerd hebt die de permissies regelt, kun je de permissies toevoegen door je `config.yml` van je BungeeCord-server aan te passen. Je vindt hierin een `permissions`-sectie en een `groups`-sectie. De zogenoemde 
+Als je geen plugin geïnstalleerd hebt die de permissies regelt, kun je de permissies toevoegen door je `config.yml` van je BungeeCord-server aan te passen. Je vindt hierin een `permissions`-sectie en een `groups`-sectie. De zogenoemde `default`-groep weergegeven onder de `permissions`-sectie is de groep die aan alle spelers gegeven wordt aan iedere speler die geen specifieke groep heeft gekregen in de `group`-sectie. Je moet simpelweg de permissies die je wilt gegeven toevoegen aan de lijst. Hetzelfde geldt voor andere groepen. Je kunt groepen aanmaken door een nieuwe sleutel toe te voegen in de `permissions`-sectie en deze te noemen naar de groep die jij wilt. Als je dit hebt gedaan, moet je simpelweg de speler toevoegen aan de groep door zijn gebruikersnaam toe te voegen onder de `groups`-sectie als een sleutel met de groep als waarde als een lijst (zoals bij de permissies in de `permissions`-sectie).
+
+Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet je de instructies van deze plugin volgen om permissies toe te voegen aan groepen of gebruikers. Voorbeelden van dit soort plugins zijn: [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/), [BungeePerms](https://www.spigotmc.org/resources/bungeeperms.25/) & [PowerfulPerms](https://www.spigotmc.org/resources/powerfulperms.8143/).
 
 ## Lijst met permissies van Bungee Chat 2
 
