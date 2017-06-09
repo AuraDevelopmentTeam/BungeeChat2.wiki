@@ -6,7 +6,7 @@ To disable (or enable) a module simply change the `enabled` key of that module's
 
 **Private Messenger** – Send private messages to other users and reply to them using the awesome reply command! Don’t feel like getting messaged? That’s OK! Just use the message toggle command to toggle the messenger for you.
 
-**Global Chatting** – Want to chat with other users server-wide? Global Chat does allow you to using the global command or using a custom set symbol. 
+**Global Chatting** – Want to chat with other users network-wide? Global Chat does allow you to using the global command or using a custom set symbol. 
 
 **Staff Chatting** – Don’t want players to see your discussions in-game? Use the Staff Chat module to talk privately with your colleague staff members.
 
