@@ -14,7 +14,7 @@ Um ein Modul zu (de-)aktivieren, änderen einfach dien Schlüssel `enabled` des 
 
 **Teamhilfe *(HelpOp)*** - Du möchtest dass Spieler netzwerkweit um Hilfe fragen können? Nutze einfach dieses Modul, um das möglich zu machen.
 
-**Spieler stummschalten *(Player Muting)*** - Schalte diese nervenden Spieler dauerhaft order für eine bestimmt Zeit stumm. *(Dieses Modul wird automatisch deaktiviert, wenn Bungee Ban auf dem Server ist, um keine Konflikte zu verursachen)*
+**Spieler stummschalten *(Player Muting)*** - Schalte diese nervenden Spieler dauerhaft order für eine bestimmt Zeit stumm. *(Dieses Modul wird automatisch deaktiviert, wenn Bungee Ban auf dem Server ist, um keine Konflikte zu verursachen.)*
 
 **Lokaler Chat *(Local Chatting)*** - Du möchtest ein einheitliches Format für alle Server? Dann ist der lokale Chat genau richtig für dich!
 
