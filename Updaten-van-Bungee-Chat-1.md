@@ -1,0 +1,6 @@
+Omdat ondersteuning voor het gebruik van Bungee Chat 1 is komen te vervallen, raden wij je aan om over te stappen op Bungee Chat 2. Je kunt dit gemakkelijk doen door de nieuwste versie van de plugin te downloaden op de [SpigotMC.org](https://www.spigotmc.org/resources/bungee-chat.12592/)-pluginpagina. Er zijn echter een aantal belangrijke veranderingen in de manier van hoe Bungee Chat 2 dingen doet. Deze veranderingen zullen in de paragrafen hieronder verder worden uitgelegd.
+
+## Veranderingen in het opslaan van gebruikersgegevens.
+
+De manier van het opslaan van gebruikersgegevens is veranderd in Bungee Chat 2. Waar Bungee Chat 1 gebruikt maakte van (bewerkbare) YAML-bestanden, maakt Bungee Chat 2 gebruik van SAV-bestanden - die je niet direct kan aanpassen. Dit betekend ook dat je je oude YAML-bestanden kan verwijderen. Maar wat als ik deze bestanden niet wil gebruiken? Dat is niet erg! Bungee Chat 2 biedt nog een andere manier voor het opslaan van je gebruikersgegevens: het gebruik van een MySQL database. Dit kun je aanzetten door naar je nieuwe `config.yml` te gaan en vervolgens de sectie `AccountDataBase` aan te passen en de plugin dan opnieuw in te laden door het gebruik van het `/bungeechat reload` commando.
+
