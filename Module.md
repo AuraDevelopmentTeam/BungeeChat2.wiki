@@ -18,11 +18,12 @@ Um ein Modul zu (de-)aktivieren, änderen einfach dien Schlüssel `enabled` des 
 
 **Lokaler Chat *(Local Chatting)*** - Du möchtest ein einheitliches Format für alle Server? Dann ist der lokale Chat genau richtig für dich!
 
-<!--
-**Join and Leave Messages** – Let it be known when a player joins or leaves your network, with the smexy Join and Leave module!
+**Betreten- und Verlassen-Nachrichten (Join and Leave Messages)*** - Lass es jeden mitbekommen, wenn ein Spieler das Netzwerk betritt oder verlässt, mit dem Betreten- und Verlassen-Modul!
 
-**Server Switch Messages** – Want to see where players are going on your network? This module does exactly that!
-Ignoring – Don’t want those stupid players to message you? Ignore them using the ignore system. 
+**Serverwechselnachrichten *(Server Switch Messages)*** - Du möchtest wissen, wohin deine Spieler im Netzwerk gehen? Dieses Modul macht genau das!
+
+<!--
+**Ignoring – Don’t want those stupid players to message you? Ignore them using the ignore system. 
 
 **Spy** - Don't trust your players and want to see what they message to each other? Than the Spy module is just what you need! It gives you the option to spy private messages using SocialSpy, but also to oversee every Local Chat at once using the LocalSpy.
 -->
