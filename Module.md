@@ -6,9 +6,9 @@ Um ein Modul zu (de-)aktivieren, änderen einfach dien Schlüssel `enabled` des 
 
 **Direktnachrichten *(Private Messenger)*** - Schicke private Nachrichten direkt zu anderen Spielern und antworte ihnen mit dem reply-Befehl. Du wilst keine Direktnachrichten? Kein Problem. Nutze einfach den messagetoggle-Befehl, um den Nachrichtendienst für dich zu (de-)aktivieren.
 
-**Private Messenger** – Send private messages to other users and reply to them using the awesome reply command! Don’t feel like getting messaged? That’s OK! Just use the message toggle command to toggle the messenger for you.
+**Globaler Chat *(Global Chatting)*** - Du möchtest mit anderen Nutzern ntzwerkweit schreiben? Globaler Chat erlaubt es dir den global-Befehl zu nutzen oder ein freiwählbares Sysmbol zu nutzen,
 
-**Global Chatting** – Want to chat with other users network-wide? Global Chat does allow you to using the global command or using a custom set symbol. 
+**Teamchat *(Staff Chatting)*** -  Du möchtest nicht, dass Nutzer deine Diskussionen ingame sehen können? Nutze das Teamchatmodul, um mit deinen Teammitglieder zu schreiben.
 
 **Staff Chatting** – Don’t want players to see your discussions in-game? Use the Staff Chat module to talk privately with your colleague staff members.
 
