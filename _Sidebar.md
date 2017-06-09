@@ -4,11 +4,17 @@
 * [[Placeholders]]
 * [[Permissions]]
 
+
+***
+
+
 **Snelle Navigatie (NL)**
 * [[Updaten van Bungee Chat 1]]
 * [[Onderdelen]] (Modules)
 * [[Plaatsvervangers]]
 * [[Permissies]]
+
+***
 
 **Schnelle Navigation (DE)**
 * [[Updaten von Bungee Chat 1]]
