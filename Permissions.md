@@ -1,3 +1,9 @@
+## How to set permissions
+
+If you do not have a permissions plugin installed you may add permissions to players by editing the `config.yml` of your BungeeCord server. In here you will find a `permissions` section and a `groups` section. The so called `default` group that is listed under `permissions` is the group given to all players without a specified group in the `groups` section. You simply need to add the permission you want to the list of permissions. The same goes for other groups. You can create groups by adding a new key to the `perissions` section and naming it after the group you want. If this is done you simply need to add the player to the group by adding the username of this player to the `groups` section as a key and then add the group as a list (like you add permissions to a group in the `permissions` section).
+
+If you actually do have a permissions plugin installed, then please follow the instructions of that plugin to add the permissions to groups or players. 
+
 ## List of permissions for Bungee Chat 2
 
 **Administrative Commands:**
