@@ -12,13 +12,13 @@ Um ein Modul zu (de-)aktivieren, änderen einfach dien Schlüssel `enabled` des 
 
 **Rundfunk *(Broadcasting)*** - Du möchtest eine Rundfunknachricht schreiben, die besser aussieht als die von BungeeCord? Nutze das Rundfunkmodul. Du kannst die die Platzhalter verwenden und viel mehr!
 
+**Teamhilfe *(HelpOp)*** - Du möchtest dass Spieler netzwerkweit um Hilfe fragen können? Nutze einfach dieses Modul, um das möglich zu machen.
+
+**Spieler stummschalten (Player Muting)*** - Schalte diese nervenden Spieler dauerhaft order für eine bestimmt Zeit stumm.
+
+**Lokaler Chat *(Local Chatting)*** - Du möchtest ein einheitliches Format für alle Server? Dann ist der lokale Chat genau richtig für dich!
+
 <!--
-**HelpOp** – Want your players to ask for help server-wide? Just enable this module to make that possible!
-
-**Player Muting** – Mute those annoying users permanently or just for a certain amount of time. 
-
-**Local Chatting** – Want one and the same local chat for every server? Than the local chat module is what you are looking for!
-
 **Join and Leave Messages** – Let it be known when a player joins or leaves your network, with the smexy Join and Leave module!
 
 **Server Switch Messages** – Want to see where players are going on your network? This module does exactly that!
