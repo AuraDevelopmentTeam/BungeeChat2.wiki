@@ -1,0 +1,8 @@
+Da wir Bunge Chat 1 nicht mehr unterstützen, empfehlen wir auf Bunge Chat 2 upzudaten. Lade einfach die neuste Version von der [SpigotMC.org-Pluginseite](https://www.spigotmc.org/resources/bungee-chat.12592/) herunter. Allerdings gibt es einige wichtige Änderungen, wie Bungee Chat 2 arbeitet. Diese Änderungen werden in den folgenden Paragraphen erklärt.
+
+## Änderungen beim Speichern der Nutzerdaten
+Wie Nutzerdaten in Bungee Chat 2 gespeichert werden, hat sich geändert. Im Gegensatz zu Bungee Chat 1, das (bearbeitbare) YAML-Dateienv erwendet hat, verwendet Bungee Chat 2 SAV-Dateien, die nicht mehr direkt bearbeitet werden können. Das heißt auch, dass du deine alten YAML-Nutzerdateien löschen kannst. Aber was ist, wenn du die neuen Datein nicht verwenden willst? Ganz einfach. Bungee Chat 2 hat eine Alternative: MySQL-Datenbank. Du kannst das Speichern in eine Datenbank in der Konfig under `AccountDataBase` einstellen. Wenn alles stimmt, führe `/bungeechat reload` aus un Bungee Chat 2 verwendet die angegeben Datenbank.
+
+## Änderungen bei der Konfiguration
+
+Weil Bungee Chat 1 mit der Konfigurationsversion `8.0` endet, setzt Bungee Chat 2 mit der Version `9.0` fort. Das heißt allerdings nicht, dass du deine gesamt Konfiguration neu machen musst. Wenn du Bungee Chat 2 startest und eine veraltete Konfigurationsversion erkannt wird, wird die Standardkonfiguration in die Datei `config.new.yml` geschrieben. Übertrage einfach deine Einstellungen in die neue Datei, lösche die alte `config.yml` und bennen anschließend `config.new.yml` in `config.yml` um. Anschließend lade das Plugin mit `/bungeechat reload` neu und schon bist du fertig!
