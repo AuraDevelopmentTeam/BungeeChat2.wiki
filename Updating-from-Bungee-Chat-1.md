@@ -1,5 +1,3 @@
-## Updating from Bungee Chat 1 to Bungee Chat 2
-
 Since we dropped all support for Bungee Chat 1, we do recommend you to update to Bungee Chat 2. You can simply do this by downloading the newest build on the [SpigotMC.org](https://www.spigotmc.org/resources/bungee-chat.12592/) page of the plugin. There are however some important changes in the way that Bungee Chat 2 does things. These changes will be further explained in the paragraphs below. 
 
 ## Changes in the way of saving userdata
