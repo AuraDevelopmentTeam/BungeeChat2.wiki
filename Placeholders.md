@@ -13,7 +13,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%month%` - Returns the current month as `MM`.  
 `%year%` - Returns the current year as `yyyy`.  
 
-**Single Player Placeholders:**
+**Single-Player-Message Placeholders:**
 
 `%name%` - Returns the name of the player.  
 `%displayname%` - Returns the displayname of the player.  
@@ -23,5 +23,30 @@ Placeholders are strings that you can add into the message to say where for exam
 `%uuid%` - Returns the UUID of the player.  
 `%servername%` - Returns the name of the server that the player is on.  
 `%serverip%` - Returns the IP of the server that the player is on.  
-`%muted_until%` - Returns the time that a player still is muted (if he or she is muted).
+`%muted_until%` - Returns the time that the player still is muted (if he or she is muted).  
 
+**Multi-Player-Message Placeholders:**
+
+`%sender_name%` - Returns the name of the sender.  
+`%sender_displayname%` - Returns the displayname of the sender.  
+`%sender_prefix%` - Returns the prefix of the sender.  
+`%sender_suffix%` - Returns the suffix of the sender.  
+`%sender_ping%` - Returns the current ping in ms of the sender.  
+`%sender_uuid%` - Returns the UUID of the sender.  
+`%sender_servername%` - Returns the name of the server that the sender is on.  
+`%sender_serverip%` - Returns the IP of the server that the sender is on.  
+`%sender_muted_until%` - Returns the time that the sender still is muted (if he or she is muted).  
+
+`%target_name%` - Returns the name of the target.  
+`%target_displayname%` - Returns the displayname of the target.  
+`%target_prefix%` - Returns the prefix of the target.  
+`%target_suffix%` - Returns the suffix of the target.  
+`%target_ping%` - Returns the current ping in ms of the target.  
+`%target_uuid%` - Returns the UUID of the target.  
+`%target_servername%` - Returns the name of the server that the target is on.  
+`%target_serverip%` - Returns the IP of the server that the target is on.  
+`%target_muted_until%` - Returns the time that the target still is muted (if he or she is muted).  
+
+**Other Placeholders:**
+
+`%message%` - Returns the message that the player has send. This will only work in most of the formats!
