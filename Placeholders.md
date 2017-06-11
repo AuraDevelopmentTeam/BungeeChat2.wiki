@@ -52,5 +52,5 @@ Placeholders are strings that you can add into the message to say where for exam
 **Other Placeholders:**
 
 `%message%` - Returns the message that the player has send. (Formats Only!)  
-`%command%` - Returns the right command format for in the Incorrect Usage Message.
-`%channel%` - Returns the channel a message has been written in. Only works in logging formats.
+`%command%` - Returns the right command format for in the Incorrect Usage Message.  
+`%channel%` - Returns the channel a message has been written in. Only works in logging formats.  
