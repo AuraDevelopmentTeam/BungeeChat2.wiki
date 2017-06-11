@@ -28,10 +28,10 @@ Placeholders are strings that you can add into the message to say where for exam
 **Multi-Player-Message Placeholders:**
 
 `%sender_name%` - Returns the name of the sender.  
-`%sender_displayname%` - Returns the displayname of the sender.  
+`%sender_displayname%` - Returns the displayname of the sender.   
 `%sender_prefix%` - Returns the prefix of the sender.  
 `%sender_suffix%` - Returns the suffix of the sender.  
-`%sender_fullname%` - Returns `%sender_prefix% %sender_name% %sender_suffix%` of the sender.  
+`%sender_fullname%` - Returns `%sender_prefix% %sender_name% %sender_suffix%` of the sender.   
 `%sender_ping%` - Returns the current ping in ms of the sender.  
 `%sender_uuid%` - Returns the UUID of the sender.  
 `%sender_servername%` - Returns the name of the server that the sender is on.  
