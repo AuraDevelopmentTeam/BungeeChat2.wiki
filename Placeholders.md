@@ -15,10 +15,10 @@ Placeholders are strings that you can add into the message to say where for exam
 **Single-Player-Message Placeholders:**
 
 `%name%` - Returns the name of the player.  
-`%displayname%` - Returns the displayname of the player. 
+`%displayname%` - Returns the displayname of the player.  
 `%prefix%` - Returns the prefix of the player.  
 `%suffix%` - Returns the suffix of the player.  
-`%fullname%` - Returns `%prefix% %name% %suffix%` of the player.
+`%fullname%` - Returns `%prefix% %name% %suffix%` of the player.  
 `%ping%` - Returns the current ping in ms of the player.  
 `%uuid%` - Returns the UUID of the player.  
 `%servername%` - Returns the name of the server that the player is on.  
