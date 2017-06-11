@@ -16,9 +16,9 @@ Placeholders are strings that you can add into the message to say where for exam
 
 `%name%` - Returns the name of the player.  
 `%displayname%` - Returns the displayname of the player.  
+`%fullname%` - Returns `%prefix%%name%%suffix%` of the player.  
 `%prefix%` - Returns the prefix of the player.  
 `%suffix%` - Returns the suffix of the player.  
-`%fullname%` - Returns `%prefix% %name% %suffix%` of the player.  
 `%ping%` - Returns the current ping in ms of the player.  
 `%uuid%` - Returns the UUID of the player.  
 `%servername%` - Returns the name of the server that the player is on.  
@@ -29,9 +29,9 @@ Placeholders are strings that you can add into the message to say where for exam
 
 `%sender_name%` - Returns the name of the sender.  
 `%sender_displayname%` - Returns the displayname of the sender.   
+`%sender_fullname%` - Returns `%sender_prefix% %sender_name% %sender_suffix%` of the sender.   
 `%sender_prefix%` - Returns the prefix of the sender.  
 `%sender_suffix%` - Returns the suffix of the sender.  
-`%sender_fullname%` - Returns `%sender_prefix% %sender_name% %sender_suffix%` of the sender.   
 `%sender_ping%` - Returns the current ping in ms of the sender.  
 `%sender_uuid%` - Returns the UUID of the sender.  
 `%sender_servername%` - Returns the name of the server that the sender is on.  
@@ -40,9 +40,9 @@ Placeholders are strings that you can add into the message to say where for exam
 
 `%target_name%` - Returns the name of the target.  
 `%target_displayname%` - Returns the displayname of the target.  
+`%target_fullname%` - Returns `%target_prefix% %target_name% %target_suffix%` of the target.  
 `%target_prefix%` - Returns the prefix of the target.  
 `%target_suffix%` - Returns the suffix of the target.  
-`%target_fullname%` - Returns `%target_prefix% %target_name% %target_suffix%` of the target.  
 `%target_ping%` - Returns the current ping in ms of the target.  
 `%target_uuid%` - Returns the UUID of the target.  
 `%target_servername%` - Returns the name of the server that the target is on.  
