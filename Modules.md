@@ -24,4 +24,10 @@ To disable (or enable) a module simply change the `enabled` key of that module's
 
 **Ignoring** – Don’t want those stupid players to message you? Ignore them using the ignore system. 
 
-**Spy** - Don't trust your players and want to see what they message to each other? Than the Spy module is just what you need! It gives you the option to spy private messages using SocialSpy, but also to oversee every Local Chat at once using the LocalSpy.
+**Spy** – Don't trust your players and want to see what they message to each other? Than the Spy module is just what you need! It gives you the option to spy private messages using SocialSpy, but also to oversee every Local Chat at once using the LocalSpy.
+
+**Anti-Advertisement** – Hate those people from other server that are trying to take your players away? Use the Anti-Advertisement Module and make it a lot harder for them.  
+
+**Anti-Duplication** – Spamming... a thing that we all hate. Anti-Duplication prevents those spammers from sending the same message over and over again.  
+
+**Anti-Swear** – Want a child-friendly server with no swearwords? Anti-Swear filters words and replaces them with that what you want!
