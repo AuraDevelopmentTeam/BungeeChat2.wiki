@@ -49,7 +49,4 @@ If you actually do have a permissions plugin installed, then please follow the i
 `bungeechat.chat.bypass.antiduplicate` - Allows users to bypass the Anti-Duplicate Filter.  
 `bungeechat.chat.bypass.toggle` - Allows you to message users even if they have toggle messenger.  
 `bungeechat.chat.bypass.chatlock` - Allows you to talk when the chat is locked.  
-
-
-
-
+`bungeechat.chat.tabcomplete` - Allows you to use tabcomplete.  
