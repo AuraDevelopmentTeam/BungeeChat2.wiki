@@ -22,7 +22,6 @@ If you actually do have a permissions plugin installed, then please follow the i
 `bungeechat.command.helpop` - Grants permissions for the `/helpop` command.  
 `bungeechat.command.helpop.view` - Grants permissions to view HelpOp messages.  
 `bungeechat.command.ignore` - Grants permissions for the `/ignore` command.  
-`bungeechat.command.ignore.bypass` - Allows you to message users even if they have ignored you.  
 `bungeechat.command.msg` - Grants permissions for the `/msg` and `/reply` command.  
 `bungeechat.command.toggle` - Grants permissions for the `/msgtoggle` command.  
 `bungeechat.command.mute` - Grants permissions for the `/mute` command.  
@@ -33,7 +32,6 @@ If you actually do have a permissions plugin installed, then please follow the i
 `bungeechat.command.socialspy` - Grants permissions for the `/socialspy` command.  
 `bungeechat.command.localspy` - Grants permissions for the `/localspy` command.  
 `bungeechat.command.chatlock` - Grants permissions for the `/lockchat` command.  
-`bungeechat.command.chatlock.bypass` - Allows you to talk when the chat is locked.  
 
 **Events:**
 
