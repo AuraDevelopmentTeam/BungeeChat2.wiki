@@ -29,7 +29,7 @@ If you actually do have a permissions plugin installed, then please follow the i
 `bungeechat.command.tempmute` - Grants permissions for the `/tempmute` command.  
 `bungeechat.command.unmute` - Grants permissions for the `/unmute` command.  
 `bungeechat.command.vanish` - Grants permissions for the `/bvanish` command.  
-`bungeechat.command.vanish.see` - Allows you to 'see' vanished players.  
+`bungeechat.command.vanish.view` - Allows you to 'see' vanished players.  
 `bungeechat.command.socialspy` - Grants permissions for the `/socialspy` command.  
 `bungeechat.command.localspy` - Grants permissions for the `/localspy` command.  
 `bungeechat.command.chatlock` - Grants permissions for the `/lockchat` command.  
