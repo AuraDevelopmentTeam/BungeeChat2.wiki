@@ -29,7 +29,7 @@ Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet 
 `bungeechat.command.tempmute` - Geeft permissie tot het `/tempmute` commando.  
 `bungeechat.command.unmute` - Geeft permissie tot het `/unmute` commando.  
 `bungeechat.command.vanish` - Geeft permissie tot het `/bvanish` commando.  
-`bungeechat.command.vanish.see` - Staat de gebruiker toe om 'verborgen' spelers te zien.
+`bungeechat.command.vanish.view` - Staat de gebruiker toe om 'verborgen' spelers te zien.
 `bungeechat.command.socialspy` - Geeft permissie tot het `/socialspy` commando.  
 `bungeechat.command.localspy` - Geeft permissie tot het `/localspy` commando.  
 `bungeechat.command.chatlock` - Geeft permissie tot het `/lockchat` commando.  
