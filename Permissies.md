@@ -16,25 +16,23 @@ Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet 
 
 `bungeechat.command.alert` - Geeft permissie tot het `/alert` commando.  
 `bungeechat.command.global` - Geeft permissie tot het `/global` commando.  
-`bungeechat.command.global.toggle` - Grants permissions to toggle Global chat using the `/global` commando.  
+`bungeechat.command.global.toggle` -  Geeft permissie tot het toggelen van Global Chat door gebruik te maken van het `/global` commando.  
 `bungeechat.command.staffchat` - Geeft permissie tot het `/staffchat` commando.   
 `bungeechat.command.staffchat.view` - Grants permissions to view StaffChat messages.  
 `bungeechat.command.helpop` - Geeft permissie tot het `/helpop` commando.  
-`bungeechat.command.helpop.view` - Grants permissions to view HelpOp messages.  
+`bungeechat.command.helpop.view` - Geeft permissie tot het zien van HelOp berichten.  
 `bungeechat.command.ignore` - Geeft permissie tot het `/ignore` commando.  
-`bungeechat.command.ignore.bypass` - Allows you to message users even if they have ignored you.  
+`bungeechat.command.ignore.bypass` - Staat gebruikers toe om tegen iemand te praten, zelfs al negeert deze persoon jou.  
 `bungeechat.command.msg` - Geeft permissie tot het `/msg` and `/reply` commando.  
 `bungeechat.command.toggle` - Geeft permissie tot het `/msgtoggle` commando.  
-`bungeechat.command.toggle.bypass` - Allows you to message users even if they have toggle messenger.  
 `bungeechat.command.mute` - Geeft permissie tot het `/mute` commando.  
 `bungeechat.command.tempmute` - Geeft permissie tot het `/tempmute` commando.  
 `bungeechat.command.unmute` - Geeft permissie tot het `/unmute` commando.  
 `bungeechat.command.vanish` - Geeft permissie tot het `/bvanish` commando.  
-`bungeechat.command.vanish.see` - Allows you to 'see' vanished players.  
+`bungeechat.command.vanish.see` - Staat de gebruiker toe om 'verborgen' spelers te zien.
 `bungeechat.command.socialspy` - Geeft permissie tot het `/socialspy` commando.  
 `bungeechat.command.localspy` - Geeft permissie tot het `/localspy` commando.  
 `bungeechat.command.chatlock` - Geeft permissie tot het `/lockchat` commando.  
-`bungeechat.command.chatlock.bypass` - Allows you to talk when the chat is locked.  
 
 **Evenementen:**
 
@@ -48,3 +46,6 @@ Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet 
 `bungeechat.chat.bypass.antiadvertisement` - Staat gebruikers toe om het  Anti-Advertisement-Filter te omzeilen.  
 `bungeechat.chat.bypass.antiswear` - Staat gebruikers toe om het  Anti-Swear-Filter te omzeilen.  
 `bungeechat.chat.bypass.antiduplicate` - Staat gebruikers toe om het  Anti-Duplicate-Filter te omzeilen.
+`bungeechat.chat.bypass.toggle` - Staat gebruikers toe om berichten te sturen, zelfs al heeft die persoon berichten uit staan.  
+`bungeechat.chat.bypass.chatlock` - Staat gebruikers toe om te praten als de chat vergrendeld is.
+ 
