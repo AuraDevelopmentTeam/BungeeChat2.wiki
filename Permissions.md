@@ -25,7 +25,6 @@ If you actually do have a permissions plugin installed, then please follow the i
 `bungeechat.command.ignore.bypass` - Allows you to message users even if they have ignored you.  
 `bungeechat.command.msg` - Grants permissions for the `/msg` and `/reply` command.  
 `bungeechat.command.toggle` - Grants permissions for the `/msgtoggle` command.  
-`bungeechat.command.toggle.bypass` - Allows you to message users even if they have toggle messenger.  
 `bungeechat.command.mute` - Grants permissions for the `/mute` command.  
 `bungeechat.command.tempmute` - Grants permissions for the `/tempmute` command.  
 `bungeechat.command.unmute` - Grants permissions for the `/unmute` command.  
@@ -48,6 +47,9 @@ If you actually do have a permissions plugin installed, then please follow the i
 `bungeechat.chat.bypass.antiadvertisement` - Allows users to bypass the Anti-Advertisement Filter.  
 `bungeechat.chat.bypass.antiswear` - Allows users to bypass the Anti-Swear Filter.  
 `bungeechat.chat.bypass.antiduplicate` - Allows users to bypass the Anti-Duplicate Filter.  
+`bungeechat.chat.bypass.toggle` - Allows you to message users even if they have toggle messenger.  
+`bungeechat.chat.bypass.chatlock` - Allows you to talk when the chat is locked.  
+
 
 
 
