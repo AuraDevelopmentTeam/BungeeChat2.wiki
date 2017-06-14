@@ -8,5 +8,5 @@ Om een onderdeel uit (of aan) te zetten, moet je simpelweg de `enabled`-sleutel 
 
 **Global Chatting** – Wil je met anderen praten netwerkbreed? Global Chat geeft je hiertoe de mogelijkheid, door gebruik te maken van het global-commando of een zelfgekozen symbool. 
 
-**Staff Chatting** - Wil je niet dat spelers kunnen meekijken met staff-gesprekken in-gane? Gebruik dan de StaffChat functie om in privé te kunnen praten met je collega staff-leden.
+**Staff Chatting** – Wil je niet dat spelers kunnen meekijken met staff-gesprekken in-gane? Gebruik dan de StaffChat functie om in privé te kunnen praten met je collega staff-leden.
 
