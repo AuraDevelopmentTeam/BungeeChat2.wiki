@@ -6,7 +6,7 @@ Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet 
 
 ## Lijst met permissies van Bungee Chat 2
 
-**Administratieve Commandos:**
+###Administratieve Commandos
 
 | Permissie | Beschrijving |
 |---|---|
@@ -14,7 +14,7 @@ Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet 
 |`bungeechat.admin.setprefix` | Geeft permissie tot het `/bungeechat setprefix` commando.|
 |`bungeechat.admin.setsuffix` | Geeft permissie tot het `/bungeechat setsuffix` commando.| 
 
-**Normale Commandos:**
+###Normale Commandos
 
 | Permissie | Beschrijving |
 |---|---|
@@ -45,7 +45,7 @@ Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet 
 |`bungeechat.message.leave` | Indien gegeven aan een speler, zal de server een bericht weergeven als hij of zij uitlogt.|   
 |`bungeechat.message.switch` | Indien gegeven aan een speler, zal de server een bericht weergeven als hij of zij van server veranderd.|  
 
-**Chat:**
+###Chat
 
 | Permissie | Beschrijving |
 |---|---|
