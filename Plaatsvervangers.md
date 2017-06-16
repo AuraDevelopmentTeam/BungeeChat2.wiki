@@ -18,24 +18,24 @@ Plaatsvervangers zijn stukjes tekst dat je aan een bericht kan toevoegen om bijv
 `%displayname%` - Geeft de huidige displaynaam van de speler terug.  
 `%fullname%` - geeft de volgende plaatsvervangers terug `%prefix%%name%%suffix%`.  
 `%prefix%` - Geeft de prefix van de speler terug.  
-`%suffix%` - Geeft de suffix van de speler terug. 
-`%ping%` - Geeft de huidige ping van de speler terug.
-`%uuid%` - Geeft de UUID van de speler terug.
-`%servername%` - Geeft de naam van de server terug waar de speler zich op bevind.
-`%serverip%` - Geeft het ip van de server terug waar de speler zich op bevind.
+`%suffix%` - Geeft de suffix van de speler terug.  
+`%ping%` - Geeft de huidige ping van de speler terug.  
+`%uuid%` - Geeft de UUID van de speler terug.  
+`%servername%` - Geeft de naam van de server terug waar de speler zich op bevind.  
+`%serverip%` - Geeft het ip van de server terug waar de speler zich op bevind.  
 `%muted_until%` - Geeft de tijd terug tot wanneer de speler gemute is (als hij of zij gemute is).  
 
 **Multi-Player-Bericht Plaatsvervangers:**
 
 `%sender_name%` - Geeft de naam van de speler die het bericht heeft verzonden terug.  
 `%sender_displayname%` - Geeft de huidige displaynaam van de speler die het bericht heeft verzonden terug.   
-`%sender_fullname%` - Geeft de volgende plaatsvervangers terug `%sender_prefix%%sender_name%%sender_suffix%.   
+`%sender_fullname%` - Geeft de volgende plaatsvervangers terug `%sender_prefix%%sender_name%%sender_suffix%`.   
 `%sender_prefix%` - Geeft de prefix van de speler die het bericht heeft verzonden terug.  
 `%sender_suffix%` - Geeft de suffix van de speler die het bericht heeft verzonden terug.    
-`%sender_ping%` - Geeft de huidige ping van de speler die het bericht heeft verzonden terug.
-`%sender_uuid%` - Geeft de UUID van de speler die het bericht heeft verzonden terug.
-`%sender_servername%` - Geeft de naam van de server terug waar de speler die het bericht heeft verzonden zich op bevind.
-`%sender_serverip%` - Geeft het ip van de server terug waar de speler die het bericht heeft verzonden zich op bevind.
+`%sender_ping%` - Geeft de huidige ping van de speler die het bericht heeft verzonden terug.  
+`%sender_uuid%` - Geeft de UUID van de speler die het bericht heeft verzonden terug.  
+`%sender_servername%` - Geeft de naam van de server terug waar de speler die het bericht heeft verzonden zich op bevind.  
+`%sender_serverip%` - Geeft het ip van de server terug waar de speler die het bericht heeft verzonden zich op bevind.  
 `%sender_muted_until%` - Geeft de tijd terug tot wanneer de speler gemute is (als hij of zij gemute is).  
 
 `%target_name%` - Geeft de naam van de persoon terug.  
