@@ -1,5 +1,5 @@
-Plaatsvervangers zijn stukjes tekst dat je aan een bericht kan toevoegen om bijvoorbeeld de gebruikers naam en server naam eraan toe te voegen. Een voorbeeld van een bericht met een placeholder is `De speler is in %sender_servername%.`.
-In dit bericht word `%sender_servername%` vervangen door de naam van de server waar de speler zich op dat moment op bevind.
+Plaatsvervangers zijn stukjes tekst die je aan een bericht kan toevoegen om bijvoorbeeld de gebruikersnaam en servernaam er aan toe te voegen. Een voorbeeld van een bericht met een plaatsvervanger is: `De speler is in %sender_servername%.`.
+In dit bericht wordt `%sender_servername%` vervangen door de naam van de server waar de speler zich op dat moment op bevindt.
 
 ## Lijst van plaatsvervangers voor Bungee Chat 2
 
