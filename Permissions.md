@@ -13,6 +13,7 @@ If you actually do have a permissions plugin installed, then please follow the i
 | `bungeechat.admin.reload` | Grants permissions for the `/bungeechat reload` command. |
 | `bungeechat.admin.setprefix` | Grants permissions for the `/bungeechat setprefix` command. |
 | `bungeechat.admin.setsuffix` | Grants permissions for the `/bungeechat setsuffix` command. |
+| `bungeechat.admin.checkversion` | When a new version is available all players with this permission get a notification message. |
 
 ### Normal Commands
 
