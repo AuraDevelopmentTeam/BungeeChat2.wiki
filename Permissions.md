@@ -14,6 +14,7 @@ If you actually do have a permissions plugin installed, then please follow the i
 | `bungeechat.admin.setprefix` | Grants permissions for the `/bungeechat setprefix` command. |
 | `bungeechat.admin.setsuffix` | Grants permissions for the `/bungeechat setsuffix` command. |
 | `bungeechat.admin.checkversion` | When a new version is available all players with this permission get a notification message. |
+| `bungeechat.admin.modules` | Grants permissions for the `/bungeechat modules` command. |
 
 ### Normal Commands
 
@@ -37,6 +38,7 @@ If you actually do have a permissions plugin installed, then please follow the i
 | `bungeechat.command.socialspy` | Grants permissions for the `/socialspy` command. |
 | `bungeechat.command.localspy` | Grants permissions for the `/localspy` command. |
 | `bungeechat.command.chatlock` | Grants permissions for the `/lockchat` command. |
+| `bungeechat.command.clearchat` | Grants permissions for the `/clearchat` command. |
 
 ### Events
 
