@@ -18,27 +18,27 @@ If you actually do have a permissions plugin installed, then please follow the i
 
 ### Normal Commands
 
-| Permission | Description |
-|---|---|
-| `bungeechat.command.alert` | Grants permissions for the `/alert` command. |
-| `bungeechat.command.global` | Grants permissions for the `/global` command. |
+| Permission | Description | Use on Console |
+|---|---|---|
+| `bungeechat.command.alert` | Grants permissions for the `/alert` command. | ✓ |
+| `bungeechat.command.global` | Grants permissions for the `/global` command. | |
 | `bungeechat.command.global.toggle` | Grants permissions to toggle Global chat using the `/global` command. |
 | `bungeechat.command.staffchat` | Grants permissions for the `/staffchat` command. |
 | `bungeechat.command.staffchat.view` | Grants permissions to view StaffChat messages. |
-| `bungeechat.command.helpop` | Grants permissions for the `/helpop` command. |
-| `bungeechat.command.helpop.view` | Grants permissions to view HelpOp messages. |
-| `bungeechat.command.ignore` | Grants permissions for the `/ignore` command. |
-| `bungeechat.command.msg` | Grants permissions for the `/msg` and `/reply` command. |
-| `bungeechat.command.toggle` | Grants permissions for the `/msgtoggle` command. |
-| `bungeechat.command.mute` | Grants permissions for the `/mute` command. |
-| `bungeechat.command.tempmute` | Grants permissions for the `/tempmute` command. |
-| `bungeechat.command.unmute` | Grants permissions for the `/unmute` command. |
-| `bungeechat.command.vanish` | Grants permissions for the `/bvanish` command. |
-| `bungeechat.command.vanish.view` | Grants permissions to 'see' vanished players. |
-| `bungeechat.command.socialspy` | Grants permissions for the `/socialspy` command. |
-| `bungeechat.command.localspy` | Grants permissions for the `/localspy` command. |
-| `bungeechat.command.chatlock` | Grants permissions for the `/lockchat` command. |
-| `bungeechat.command.clearchat` | Grants permissions for the `/clearchat` command. |
+| `bungeechat.command.helpop` | Grants permissions for the `/helpop` command. | |
+| `bungeechat.command.helpop.view` | Grants permissions to view HelpOp messages. | |
+| `bungeechat.command.ignore` | Grants permissions for the `/ignore` command. | |
+| `bungeechat.command.msg` | Grants permissions for the `/msg` and `/reply` command. | |
+| `bungeechat.command.toggle` | Grants permissions for the `/msgtoggle` command. | |
+| `bungeechat.command.mute` | Grants permissions for the `/mute` command. | |
+| `bungeechat.command.tempmute` | Grants permissions for the `/tempmute` command. | |
+| `bungeechat.command.unmute` | Grants permissions for the `/unmute` command. | |
+| `bungeechat.command.vanish` | Grants permissions for the `/bvanish` command. | |
+| `bungeechat.command.vanish.view` | Grants permissions to 'see' vanished players. | |
+| `bungeechat.command.socialspy` | Grants permissions for the `/socialspy` command. | |
+| `bungeechat.command.localspy` | Grants permissions for the `/localspy` command. | |
+| `bungeechat.command.chatlock` | Grants permissions for the `/lockchat` command. | |
+| `bungeechat.command.clearchat` | Grants permissions for the `/clearchat` command. | ✓ |
 
 ### Events
 
