@@ -18,7 +18,7 @@ If you actually do have a permissions plugin installed, then please follow the i
 
 ### Normal Commands
 
-| Permission | Description | Use on Console |
+| Permission | Description | Run from Console |
 |---|---|---|
 | `bungeechat.command.alert` | Grants permissions for the `/alert` command. | ✓ |
 | `bungeechat.command.global` | Grants permissions for the `/global` command. | |
