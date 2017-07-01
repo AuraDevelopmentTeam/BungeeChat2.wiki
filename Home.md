@@ -4,7 +4,7 @@
 * [[Modules]]
 * [[Placeholders]]
 * [[Permissions]]
-* [[API|API-EN]]
+* [[Console Commands]]
 
 ### Nederlands? Klik één van de links hieronder voor Nederlandstalige versies:
 
@@ -12,8 +12,6 @@
 * [[Onderdelen]]
 * [[Plaatsvervangers]]
 * [[Permissies]]
-* [[API|API-NL]]
-
 
 ### Deutsch? Klicke auf die folgenden Links, um zur Deutschen Version zu kommen:
 
@@ -21,4 +19,3 @@
 * [[Module]]
 * [[Platzhalter]]
 * [[Berechtigungen]]
-* [[API|API-DE]]
