@@ -24,7 +24,7 @@ _(Commands entered on the console do not require the slash)_
 | /staffchat (message) | ✓ |
 | /helpop (message) | ✓ |
 | /ignore (player) | X |
-| /msg (message) | ✓ |
+| /msg (player) (message) | ✓ |
 | /reply (message) | ✓ |
 | /msgtoggle | X |
 | /mute (player) | ✓ |
