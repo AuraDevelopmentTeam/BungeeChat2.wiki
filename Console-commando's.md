@@ -7,7 +7,7 @@ Kijk op de [Permissies](https://github.com/AuraDevelopmentTeam/BungeeChat2/wiki/
 
 _(Commando's hebben geen slash nodig indien ze worden uitgevoerd in de console)_
 
-| Command | Kan worden uitgevoerd door de Console |
+| Commando| Kan worden uitgevoerd door de Console |
 |---|---|
 | /bungeechat | ✓ |
 | /bungeechat reload | ✓ |
@@ -15,9 +15,9 @@ _(Commando's hebben geen slash nodig indien ze worden uitgevoerd in de console)_
 | /bungeechat setsuffix (speler) [new suffix] | ✓ |
 | /bungeechat modules | ✓ |
 
-### Normal Commands
+### Normale Commando's
 
-| Command |  Kan worden uitgevoerd door de Console |
+| Commando|  Kan worden uitgevoerd door de Console |
 |---|---|
 | /alert (bericht) | ✓ |
 | /global (bericht) | ✓ |
