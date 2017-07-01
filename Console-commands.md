@@ -34,4 +34,4 @@ _(Commands entered on the console do not require the slash)_
 | /socialspy | X |
 | /localspy | X |
 | /lockchat | X |
-| /clearchat <local|global> | ✓ |
+| /clearchat <local:global> | ✓ |
