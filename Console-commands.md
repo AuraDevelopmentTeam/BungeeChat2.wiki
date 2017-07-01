@@ -11,8 +11,8 @@ _(Commands entered on the console do not require the slash)_
 |---|---|
 | /bungeechat | ✓ |
 | /bungeechat reload | ✓ |
-| /bungeechat setprefix <player> [new prefix] | ✓ |
-| /bungeechat setsuffix <player> [new suffix] | ✓ |
+| /bungeechat setprefix (player) [new prefix] | ✓ |
+| /bungeechat setsuffix (player) [new suffix] | ✓ |
 | /bungeechat modules | ✓ |
 
 ### Normal Commands
