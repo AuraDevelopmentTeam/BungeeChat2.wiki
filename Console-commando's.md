@@ -1,7 +1,7 @@
 ## Console-commando's
 
 Hieronder staat een lijst van alle commando's die de console kan uitvoeren.
-Kijk op de [Permissions](https://github.com/AuraDevelopmentTeam/BungeeChat2/wiki/Permissions)-pagina voor een lijst met alle permissies en uitleg hiervan.
+Kijk op de [Permissies](https://github.com/AuraDevelopmentTeam/BungeeChat2/wiki/Permissies)-pagina voor een lijst met alle permissies en uitleg hiervan.
 
 ### Administratieve Commando's 
 
