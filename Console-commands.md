@@ -19,19 +19,19 @@ _(Commands entered on the console do not require the slash)_
 
 | Command | Run from Console |
 |---|---|
-| /alert <message> | ✓ |
-| /global <message> | ✓ |
-| /staffchat <message> | ✓ |
-| /helpop <message> | ✓ |
-| /ignore <player> | X |
-| /msg <message> | ✓ |
-| /reply <message> | ✓ |
+| /alert (message) | ✓ |
+| /global (message) | ✓ |
+| /staffchat (message) | ✓ |
+| /helpop (message) | ✓ |
+| /ignore (player) | X |
+| /msg (message) | ✓ |
+| /reply (message) | ✓ |
 | /msgtoggle | X |
-| /mute <player> | ✓ |
-| /tempmute <player> <time> | ✓ |
-| /unmute <player> | ✓ |
+| /mute (player) | ✓ |
+| /tempmute (player) (time) | ✓ |
+| /unmute (player) | ✓ |
 | /bvanish | X |
 | /socialspy | X |
 | /localspy | X |
 | /lockchat | X |
-| /clearchat <local:global> | ✓ |
+| /clearchat (local:global) | ✓ |
