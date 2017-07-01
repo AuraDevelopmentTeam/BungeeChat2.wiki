@@ -12,6 +12,7 @@
 * [[Onderdelen]]
 * [[Plaatsvervangers]]
 * [[Permissies]]
+* [[Console Commando's]]
 
 ### Deutsch? Klicke auf die folgenden Links, um zur Deutschen Version zu kommen:
 
