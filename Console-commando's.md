@@ -1,0 +1,37 @@
+## Console-commando's
+
+Hieronder staat een lijst van alle commando's die de console kan uitvoeren.
+Kijk op de [Permissions](https://github.com/AuraDevelopmentTeam/BungeeChat2/wiki/Permissions)-pagina voor een lijst met alle permissies en uitleg hiervan.
+
+### Administratieve Commando's 
+
+_(Commando's hebben geen slash nodig indien ze worden uitgevoerd in de console)_
+
+| Command | Kan worden uitgevoerd door de Console |
+|---|---|
+| /bungeechat | ✓ |
+| /bungeechat reload | ✓ |
+| /bungeechat setprefix (speler) [new prefix] | ✓ |
+| /bungeechat setsuffix (speler) [new suffix] | ✓ |
+| /bungeechat modules | ✓ |
+
+### Normal Commands
+
+| Command |  Kan worden uitgevoerd door de Console |
+|---|---|
+| /alert (bericht) | ✓ |
+| /global (bericht) | ✓ |
+| /staffchat (bericht) | ✓ |
+| /helpop (bericht) | ✓ |
+| /ignore (speler) | X |
+| /msg (speler) (bericht) | ✓ |
+| /reply (bericht) | ✓ |
+| /msgtoggle | X |
+| /mute (speler) | ✓ |
+| /tempmute (speler) (tijd) | ✓ |
+| /unmute (speler) | ✓ |
+| /bvanish | X |
+| /socialspy | X |
+| /localspy | X |
+| /lockchat | X |
+| /clearchat (local:global) | ✓ |
