@@ -13,6 +13,7 @@
 * [[Onderdelen]] (Modules)
 * [[Plaatsvervangers]]
 * [[Permissies]]
+* [[Console-commando's]]
 
 ***
 
