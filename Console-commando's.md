@@ -11,8 +11,8 @@ _(Commando's hebben geen slash nodig indien ze worden uitgevoerd in de console)_
 |---|---|
 | /bungeechat | ✓ |
 | /bungeechat reload | ✓ |
-| /bungeechat setprefix (speler) [new prefix] | ✓ |
-| /bungeechat setsuffix (speler) [new suffix] | ✓ |
+| /bungeechat setprefix (speler) [nieuwe prefix] | ✓ |
+| /bungeechat setsuffix (speler) [nieuwe suffix] | ✓ |
 | /bungeechat modules | ✓ |
 
 ### Normale Commando's
