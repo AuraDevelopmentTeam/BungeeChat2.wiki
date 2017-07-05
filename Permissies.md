@@ -13,6 +13,8 @@ Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet 
 |`bungeechat.admin.reload` | Geeft permissie tot het `/bungeechat reload` commando.|
 |`bungeechat.admin.setprefix` | Geeft permissie tot het `/bungeechat setprefix` commando.|
 |`bungeechat.admin.setsuffix` | Geeft permissie tot het `/bungeechat setsuffix` commando.| 
+| `bungeechat.admin.checkversion` | Alle spelers met deze permissie krijgen een notificatie wanneer er een update beschikbaar is. |
+| `bungeechat.admin.modules` | Geeft permissie tot het `/bungeechat modules` commando. |
 
 ### Normale Commandos
 
@@ -36,6 +38,8 @@ Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet 
 |`bungeechat.command.socialspy` | Geeft permissie tot het `/socialspy` commando.|  
 |`bungeechat.command.localspy` | Geeft permissie tot het `/localspy` commando.|  
 |`bungeechat.command.chatlock` | Geeft permissie tot het `/lockchat` commando.|  
+| `bungeechat.command.clearchat` | Geeft permissie tot het `/clearchat` commando. |
+
 
 ### Evenementen
 
