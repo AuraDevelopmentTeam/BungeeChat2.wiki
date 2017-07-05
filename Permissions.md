@@ -46,7 +46,7 @@ If you actually do have a permissions plugin installed, then please follow the i
 |---|---|
 | `bungeechat.message.join` | When given to a player, the server will display a message when they join. |
 | `bungeechat.message.leave` | When given to a player, the server will display a message when they leave. |
-| `bungeechat.message.switch` | When given to a player, the server will display a message when they switche from server. |
+| `bungeechat.message.switch` | When given to a player, the server will display a message when they switch from server. |
 
 ### Chat
 
