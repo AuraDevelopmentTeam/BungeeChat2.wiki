@@ -24,9 +24,9 @@ Als je echter wel een plugin hebt geïnstalleerd die de permissies regelt, moet 
 |`bungeechat.command.global` | Geeft permissie tot het `/global` commando.|  
 |`bungeechat.command.global.toggle` |  Geeft permissie tot het toggelen van Global Chat door gebruik te maken van het `/global` commando.|  
 |`bungeechat.command.staffchat` | Geeft permissie tot het `/staffchat` commando.|   
-|`bungeechat.command.staffchat.view` | Grants permissions to view StaffChat messages.|  
+|`bungeechat.command.staffchat.view` | Geeft permissie tot het zien van StaffChat-berichten. |  
 |`bungeechat.command.helpop` | Geeft permissie tot het `/helpop` commando.|  
-|`bungeechat.command.helpop.view` | Geeft permissie tot het zien van HelpOp berichten.|  
+|`bungeechat.command.helpop.view` | Geeft permissie tot het zien van HelpOp-berichten.|  
 |`bungeechat.command.ignore` | Geeft permissie tot het `/ignore` commando.|  
 |`bungeechat.command.msg` | Geeft permissie tot het `/msg` and `/reply` commando.|  
 |`bungeechat.command.toggle` | Geeft permissie tot het `/msgtoggle` commando.|  
