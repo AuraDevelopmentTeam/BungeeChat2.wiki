@@ -38,13 +38,13 @@ This will change the prefix for a player.
 ## setsuffix
 | Command | Usage | Permission | Suggested Rank |  Can be run from Console |
 | - | - | - | - | - |
-| setprefix | `/bungeechat setsuffix (player) [new suffix]` | `bungeechat.command.setsuffix` | Admin | :heavy_check_mark: |
+| setsufffix | `/bungeechat setsuffix (player) [new suffix]` | `bungeechat.command.setsuffix` | Admin | :heavy_check_mark: |
 
 This will change the suffix of a player.
 ## modules
 | Command | Usage | Permission | Suggested Rank |  Can be run from Console |
 | - | - | - | - | - |
-| setprefix | `/bungeechat setprefix <` | `bungeechat.command.modules` | trusted staff | :heavy_check_mark: |
+| modules | `/bungeechat modules` | `bungeechat.command.modules` | trusted staff | :heavy_check_mark: |
 
 This command will show a list of enabled modules.
 ## alert
