@@ -25,6 +25,7 @@ In dit bericht wordt `%sender_servername%` vervangen door de naam van de server 
 `%servername%` - Geeft de naam van de server terug waar de speler zich op bevind.  
 `%serverip%` - Geeft het ip van de server terug waar de speler zich op bevind.  
 `%muted_until%` - Geeft de tijd terug tot wanneer de speler gemute is (als hij of zij gemute is).  
+`%server_online%` - Geeft de hoeveelheid spelers die online zijn op de server van de speler.
 
 **Multi-Player-Bericht Plaatsvervangers:**
 
@@ -38,6 +39,7 @@ In dit bericht wordt `%sender_servername%` vervangen door de naam van de server 
 `%sender_servername%` - Geeft de naam van de server terug waar de speler die het bericht heeft verzonden zich op bevind.  
 `%sender_serverip%` - Geeft het ip van de server terug waar de speler die het bericht heeft verzonden zich op bevind.  
 `%sender_muted_until%` - Geeft de tijd terug tot wanneer de speler gemute is (als hij of zij gemute is).  
+`%sender_server_online%` - Geeft de hoeveelheid spelers die online zijn op de server van de zender.
 
 `%target_name%` - Geeft de naam van de persoon terug.  
 `%target_displayname%` - Geeft de huidige displaynaam van de persoon terug.  
@@ -49,9 +51,11 @@ In dit bericht wordt `%sender_servername%` vervangen door de naam van de server 
 `%target_servername%` - Geeft de naam van de server terug waar de persoon mee verbonden is.  
 `%target_serverip%` - Geeft het ip van de server terug waar de persoon zich op bevind.  
 `%target_muted_until%` - Geeft de tijd terug tot wanneer iemand gemute is (als hij of zij gemute is).  
+`%tagert_server_online%` - Geeft de hoeveelheid spelers die online zijn op de server van het doelwit.
 
 **Andere Plaatsvervangers:**
 
 `%message%` - Geeft het gestuurde bericht terug. (Alleen Formats!)  
 `%command%` - Geeft het uitgevoerde command terug in het correcte formaat.  
 `%channel%` - Geeft de channel dat een bericht in is verstuurd, werkt alleen voor logfiles.  
+`%network_online%` - Geeft de hoeveelheid spelers die online zijn op je netwerk.
