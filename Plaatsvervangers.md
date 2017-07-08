@@ -51,7 +51,7 @@ In dit bericht wordt `%sender_servername%` vervangen door de naam van de server 
 `%target_servername%` - Geeft de naam van de server terug waar de persoon mee verbonden is.  
 `%target_serverip%` - Geeft het ip van de server terug waar de persoon zich op bevind.  
 `%target_muted_until%` - Geeft de tijd terug tot wanneer iemand gemute is (als hij of zij gemute is).  
-`%tagert_server_online%` - Geeft de hoeveelheid spelers die online zijn op de server van het doelwit.
+`%target_server_online%` - Geeft de hoeveelheid spelers die online zijn op de server van het doelwit.
 
 **Andere Plaatsvervangers:**
 
