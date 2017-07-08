@@ -26,6 +26,8 @@ To disable (or enable) a module simply change the `enabled` key of that module's
 
 **Local Chatting** – Want one and the same local chat for every server? Than the local chat module is what you are looking for!
 
+**MOTD** – Send your Message of the Day to your players when they join, so they will never miss any news or important information!
+
 **Private Messenger** – Send private messages to other users and reply to them using the awesome reply command! Don’t feel like getting messaged? That’s OK! Just use the message toggle command to toggle the messenger for you.
 
 **Player Muting** – Mute those annoying users permanently or just for a certain amount of time. *(This module gets deactivated automatically when Bungee Ban is detected on the server to prevent conflicts.)*'
@@ -38,3 +40,4 @@ To disable (or enable) a module simply change the `enabled` key of that module's
 
 **BungeeCord Vanish** – Don't like to be seen or messaged at all? Use the BungeeCord Vanish Module and you will be hidden from modules such as the Tab Completion Module and Private Messenger Module.
 
+**Welcome Messages** – Want to give you players a special welcome? Welcome Messages could do so!
