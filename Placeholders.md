@@ -24,6 +24,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%servername%` - Returns the name of the server that the player is on.  
 `%serverip%` - Returns the IP of the server that the player is on.  
 `%muted_until%` - Returns the timestamp of when the player will be unmuted (if he or she is muted).  
+`%server_online%` - Return the amount of players on the player's server.  
 
 **Multi-Player-Message Placeholders:**
 
@@ -37,6 +38,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%sender_servername%` - Returns the name of the server that the sender is on.  
 `%sender_serverip%` - Returns the IP of the server that the sender is on.  
 `%sender_muted_until%` - Returns the timestamp of when the sender will be unmuted (if he or she is muted).  
+`%sender_server_online%` - Return the amount of players on the sender's server.  
 
 `%target_name%` - Returns the name of the target.  
 `%target_displayname%` - Returns the displayname of the target.  
@@ -48,9 +50,11 @@ Placeholders are strings that you can add into the message to say where for exam
 `%target_servername%` - Returns the name of the server that the target is on.  
 `%target_serverip%` - Returns the IP of the server that the target is on.  
 `%target_muted_until%` - Returns the timestamp of when the target will be unmuted (if he or she is muted).  
+`%target_server_online%` - Return the amount of players on the target's server.  
 
 **Other Placeholders:**
 
 `%message%` - Returns the message that the player has send. (Formats Only!)  
 `%command%` - Returns the right command format for in the Incorrect Usage Message.  
 `%channel%` - Returns the channel a message has been written in. Only works in logging formats.  
+`%network_online%` - Return the amount of players on your network.
