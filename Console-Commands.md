@@ -1,5 +1,3 @@
-## Console Commands
-
 Here is a list of commands that can be run from the console.
 Refer to the [Permissions](https://github.com/AuraDevelopmentTeam/BungeeChat2/wiki/Permissions) page for permission nodes and explanation of each command.
 
