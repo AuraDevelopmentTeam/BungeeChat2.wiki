@@ -54,7 +54,7 @@ If you actually do have a permissions plugin installed, then please follow the i
 | Permission | Description |
 |---|---|
 | `bungeechat.chat.color.<color name>` | Grants permission to use [color codes](http://minecraft.gamepedia.com/Formatting_codes). |
-| `bungeechat.chat.format.<format>` | Grants permission to use [format codes](http://minecraft.gamepedia.com/Formatting_codes). |
+| `bungeechat.chat.format.<format name>` | Grants permission to use [format codes](http://minecraft.gamepedia.com/Formatting_codes). |
 | `bungeechat.chat.bypass.antiadvertisement` | Allows users to bypass the Anti-Advertisement Filter. |
 | `bungeechat.chat.bypass.antiswear` | Allows users to bypass the Anti-Swear Filter. |
 | `bungeechat.chat.bypass.antiduplicate` | Allows users to bypass the Anti-Duplicate Filter. |
