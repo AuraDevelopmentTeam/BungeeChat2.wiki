@@ -1,8 +1,7 @@
-Here is a list of commands that can be run from the console.
+Here is a list of all available commands.  
 Refer to the [Permissions](https://github.com/AuraDevelopmentTeam/BungeeChat2/wiki/Permissions) page for permission nodes and explanation of each command.
 
-`(words)` = required parameter
-
+`(words)` = required parameter  
 `[words]` = optional parameter
 
 _(Commands entered on the console do not require the slash)_
