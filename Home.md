@@ -4,7 +4,7 @@
 * [[Modules]]
 * [[Placeholders]]
 * [[Permissions]]
-* [[Console Commands]]
+* [[Commands]]
 
 ### Nederlands? Klik één van de links hieronder voor Nederlandstalige versies:
 
