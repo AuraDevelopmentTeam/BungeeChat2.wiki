@@ -28,8 +28,8 @@ _(Commands entered on the console do not require the slash)_
 | [vanish](#vanish) | `/bvanish` | `bungeechat.command.vanish` | :x: |
 | [socialspy](#socialspy) | `/socialspy` | `bungeechat.command.socialspy`| :x: |
 | [localspy](#localspy) | `/localspy` | `bungeechat.command.localspy` | :x: |
-| [chatlock](#chatlock) | `/chatlock <local|global> [clear]` | `bungeechat.command.lockchat` | :heavy_check_mark: |
-| [clearchat](#clearchat) | `/clearchat <local|global>` | `bungeechat.command.clearchat` | :heavy_check_mark: |
+| [chatlock](#chatlock) | `/chatlock <local\|global> [clear]` | `bungeechat.command.lockchat` | :heavy_check_mark: |
+| [clearchat](#clearchat) | `/clearchat <local\|global>` | `bungeechat.command.clearchat` | :heavy_check_mark: |
 
 # Description
 
