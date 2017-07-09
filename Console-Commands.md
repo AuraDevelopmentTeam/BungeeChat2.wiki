@@ -60,7 +60,7 @@ Sends a message through the global chat.
 ## staffchat
 | Command | Usage | Permission | Suggested Rank |  Can be run from Console |
 | - | - | - | - | - |
-| staffchat | `/staffchat [message]` | `bungeechat.command.staffchat` | staff | X |
+| staffchat | `/staffchat [message]` | `bungeechat.command.staffchat` | staff | :heavy_check_mark: |
 
 Send messages to the staff chat.
 
