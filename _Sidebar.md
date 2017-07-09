@@ -3,7 +3,7 @@
 * [[Modules]]
 * [[Placeholders]]
 * [[Permissions]]
-* [[Console Commands]]
+* [[Commands]]
 
 ***
 
