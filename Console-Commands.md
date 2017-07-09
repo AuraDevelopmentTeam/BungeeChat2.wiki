@@ -70,7 +70,7 @@ Requires `bungeechat.command.staffchat.view` to read StaffChat messages.
 ## helpop
 | Command | Usage | Permission | Suggested Rank |  Can be run from Console |
 | - | - | - | - | - |
-| helpop | `/helpop [message]` | `bungeechat.command.helpop` | Donator | :heavy_check_mark: |
+| helpop | `/helpop [message]` | `bungeechat.command.helpop` | Donator | X |
 
 Send messages to the helpop chat.
 
