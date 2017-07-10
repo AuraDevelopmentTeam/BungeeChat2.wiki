@@ -83,7 +83,8 @@ Editor's note: This could be used as a 'priority support' channel for donators.
 
 This will allow a player to ignore all messages from another player
 
-## msg ## reply
+## msg
+## reply
 
 Have private* conversations with other players!  
 Reply will reply to the last player that sent you a private message.
