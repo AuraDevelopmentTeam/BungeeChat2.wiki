@@ -20,8 +20,8 @@ _(Commands entered on the console do not require the slash)_
 | [staffchat](#staffchat) | `/staffchat [message]` | `bungeechat.command.staffchat` | :heavy_check_mark: |
 | [helpop](#helpop) | `/helpop [message]` | `bungeechat.command.helpop` | :heavy_check_mark: |
 | [ignore](#ignore) | `/ignore <player>` | `bungeechat.command.ignore` | :x: |
-| [msg](#msg & reply) | `/msg [player] <message>` | `bungeechat.command.msg`  | :heavy_check_mark: |
-| [reply](#msg_&_reply) | `/reply <message>` | `bungeechat.command.msg` | :heavy_check_mark: |
+| [msg](#msg&reply) | `/msg [player] <message>` | `bungeechat.command.msg`  | :heavy_check_mark: |
+| [reply](#msg&reply) | `/reply <message>` | `bungeechat.command.msg` | :heavy_check_mark: |
 | [mute](#mute) | `/mute <player>` | `bungeechat.command.mute` | :heavy_check_mark: |
 | [tempmute](#tempmute) | `/tempmute (player) <time>` | `bungeechat.command.tempmute` | :heavy_check_mark: |
 | [unmute](#unmute) | `/unmute <player>` | `bungeechat.command.unmute` | :heavy_check_mark: |
