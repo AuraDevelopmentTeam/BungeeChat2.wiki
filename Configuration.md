@@ -13,7 +13,7 @@ The header, any functionality of BC is grouped into modules, which  can generall
 
 
 ```yaml
-    Alert:
+  Alert:
       enabled: true
       aliases:
         - broadcast
@@ -22,7 +22,7 @@ The header, any functionality of BC is grouped into modules, which  can generall
         - bbc
 ```
 **needed permission:**
-```bungeechat.command.alert``` for execution<br>
+```bungeechat.command.alert``` for using<br>
 _An alert is a message broadcasted to any connected node, almost same function as bungee vanilla style alerting. Aliases for executing the command can be defined._
 
 
@@ -198,18 +198,18 @@ _description_
         - r
       ignoreBukkitLocalChat: false
       disableWithOtherMutePlugins: true
-```yaml
+```
 _**needed permission:**
 bungeechat._<br>
 description
 ```
     ServerSwitchMessages:
       enabled: true
-```yaml
+```
 _**needed permission:**
 bungeechat._<br>
 description
-```
+```yaml
     Spy:
       enabled: true
       aliases:
@@ -266,5 +266,4 @@ _description_
     defaultPrefix: "&7[Member]"
     defaultSuffix: "&r"
 ```
-_description_
-    
+_description
