@@ -52,7 +52,7 @@ Exceptions can be defined with the option ```Whitelisted```._\
 **added in version:** x.x (config version x.x) \
 **needed permission:**
 ```bungeechat.chat.bypass.antiduplicate```	for bypassing\
-_Any type of chatmessages will be checked if it has been repeated within the it has ```checkPastMessages``` defined amount of last messages by the same user._
+_Any type of chatmessage will checked for a repeation within a defined amount of last messages by the same user defined by ```checkPastMessages``` ._
 <h2>AntiSwear</h2>
 
 ```yaml
