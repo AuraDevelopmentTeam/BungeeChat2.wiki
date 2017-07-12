@@ -5,6 +5,7 @@
 * [[Placeholders]]
 * [[Permissions]]
 * [[Commands]]
+* [[Configuration]]
 
 ### Nederlands? Klik één van de links hieronder voor Nederlandstalige versies:
 
