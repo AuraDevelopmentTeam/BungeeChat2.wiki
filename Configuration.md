@@ -33,7 +33,7 @@ _An alert is a message broadcasted to any connected node, almost same function a
         - www.google.com
 ```
 **needed permission:** bungeechat.<br>
-_An alert is a message broadcasted to any connected node, almost same function as bungee vanilla style alerting. Aliases for executing the command can be defined._
+_description._
 
 ```yaml
     AntiDuplication:
@@ -55,9 +55,9 @@ bungeechat.chat.bypass.antiduplicate<br>
         - tyfus
       replacement: "****"
 ```
-_**needed permission:**
-bungeechat._<br>
-description
+**needed permission:**
+bungeechat.<br>
+_description_
 ```yaml
     AutoBroadcast:
       enabled: false
