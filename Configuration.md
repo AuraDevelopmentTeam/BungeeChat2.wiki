@@ -13,13 +13,13 @@ The header, any functionality of BC is grouped into modules, which  can generall
 
 
 ```yaml
-  Alert:
-    enabled: true
-    aliases:
-      - broadcast
-      - bc
-      - balert
-      - bbc
+    Alert:
+      enabled: true
+      aliases:
+        - broadcast
+        - bc
+        - balert
+        - bbc
 ```
 **needed permission:**
 ```bungeechat.command.alert``` for execution<br>
