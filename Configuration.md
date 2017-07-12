@@ -21,7 +21,8 @@ The header, any functionality of BC is grouped into modules, which  can generall
       - balert
       - bbc
 ```
-**needed permission:** bungeechat.command.alert<br>
+**needed permission:**
+```bungeechat.command.alert``` for using<br>
 _An alert is a message broadcasted to any connected node, almost same function as bungee vanilla style alerting. Aliases for executing the command can be defined._
 
 
@@ -32,8 +33,9 @@ _An alert is a message broadcasted to any connected node, almost same function a
       whitelisted:
         - www.google.com
 ```
-**needed permission:** bungeechat.<br>
-_description._
+**needed permission:**
+```bungeechat.chat.bypass.antiadvertisement```	for bypassing.<br>
+_Any type of chat will be checked for certain patterns and filtered out if tested positive._
 
 ```yaml
     AntiDuplication:
@@ -41,7 +43,7 @@ _description._
       checkPastMessages: 5
 ```
 **needed permission:**
-bungeechat.chat.bypass.antiduplicate<br>
+```bungeechat.chat.bypass.antiduplicate```	for bypassing.<br>
 ```yaml
     AntiSwear:
       enabled: true
@@ -55,9 +57,9 @@ bungeechat.chat.bypass.antiduplicate<br>
         - tyfus
       replacement: "****"
 ```
-**needed permission:**
-bungeechat.<br>
-_description_
+_**needed permission:**
+```bungeechat.```<br>
+description
 ```yaml
     AutoBroadcast:
       enabled: false
