@@ -22,7 +22,7 @@ The header, any functionality of BC is grouped into modules, which  can generall
       - bbc
 ```
 **needed permission:**
-```bungeechat.command.alert``` for using<br>
+```bungeechat.command.alert``` for execution<br>
 _An alert is a message broadcasted to any connected node, almost same function as bungee vanilla style alerting. Aliases for executing the command can be defined._
 
 
