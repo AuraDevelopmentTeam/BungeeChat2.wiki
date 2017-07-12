@@ -2,15 +2,16 @@
 
 ```Version: 10.0```
 
-Please do not change anything here without having a deeper understanding<br> 
+Please do not change anything here without having a deeper understanding}
 Please keep in mind all defined aliases in this ```config.yml``` will block MC command on the local server nodes
 ```yaml
 Settings:
-   Modules:
+  Modules:
 ```
 The header, any functionality of BC is grouped into modules, which  can generally be enabled or disabled
 
 
+<h2>Alert</h2>
 
 ```yaml
   Alert:
@@ -21,11 +22,13 @@ The header, any functionality of BC is grouped into modules, which  can generall
         - balert
         - bbc
 ```
+**added in version:** x.x (config version x.x) \
 **needed permission:**
-```bungeechat.command.alert``` for using<br>
+```bungeechat.command.alert``` for execution\
 _An alert is a message broadcasted to any connected node, almost same function as bungee vanilla style alerting. Aliases for executing the command can be defined._
 
 
+<h2>AntiAdvertising</h2>
 
 ```yaml
     AntiAdvertising:
@@ -33,17 +36,25 @@ _An alert is a message broadcasted to any connected node, almost same function a
       whitelisted:
         - www.google.com
 ```
+**added in version:** x.x (config version x.x) \
 **needed permission:**
-```bungeechat.chat.bypass.antiadvertisement```	for bypassing.<br>
-_Any type of chat will be checked for certain patterns and filtered out if tested positive._
+```bungeechat.chat.bypass.antiadvertisement```	for bypassing\
+_Any type of chat will be checked for certain patterns and filtered out if tested positive against advertisement.\
+Exceptions can be defined with the option ```Whitelisted```._\
+
+<h2>AntiDuplication</h2>
 
 ```yaml
     AntiDuplication:
       enabled: true
       checkPastMessages: 5
 ```
+**added in version:** x.x (config version x.x) \
 **needed permission:**
-```bungeechat.chat.bypass.antiduplicate```	for bypassing.<br>
+```bungeechat.chat.bypass.antiduplicate```	for bypassing\
+_Any type of chatmessages will be checked if it has been repeated within the it has ```checkPastMessages``` defined amount of last messages by the same user._
+<h2>AntiSwear</h2>
+
 ```yaml
     AntiSwear:
       enabled: true
@@ -57,9 +68,14 @@ _Any type of chat will be checked for certain patterns and filtered out if teste
         - tyfus
       replacement: "****"
 ```
-_**needed permission:**
-```bungeechat.```<br>
-description
+**added in version:** x.x (config version x.x) \
+**needed permission:**
+```bungeechat.chat.bypass.antiswear``` for bypassing\
+_Any type of chat will be checked for excluded words and filtered out if tested positive against the excluded-words- list  defined by the option ```messages:```  \
+The  procedures ```freeMatching``` ```leetSpeak``` ```ignoreSpaces``` ```ignoreDuplicateLetters``` can be enabled to detect those unwanted words sligthly changed.\
+More details about text patterns research can be found <a href=''>here</a>_
+<h2>AutoBroadcast</h2>
+
 ```yaml
     AutoBroadcast:
       enabled: false
@@ -70,7 +86,11 @@ description
        - "Message 2\nwith newline!"
        - "&6Message 3 &lwith &4colors &band &r&0Formats &mtoo!"
 ```
-_description_
+_The plugin will broadcast messages defined under ```messages:```\
+The order of the broadcasted messages can be defioned for successive or random rotation with ```random:```
+The ```interval``` defines the frequency of broadcasting in seconds_
+<h2>ChatLock</h2>
+
 ```yaml
     ChatLock:
       enabled: true
@@ -79,6 +99,8 @@ _description_
         - lockchat
 ```
 _description_
+<h2>ChatLogging</h2>
+
 ```yaml
     ChatLogging:
       enabled: true
@@ -88,6 +110,8 @@ _description_
       logFile: "logs/%year%-%month%-%day%-chat.log"
 ```
 _description_
+<h2>ClearChat</h2>
+
 ```yaml
     ClearChat:
       enabled: true
@@ -97,6 +121,8 @@ _description_
         - chatclear
 ```
 _description_
+<h2>GlobalChat</h2>
+
 ```yaml
     GlobalChat:
       enabled: true
@@ -114,9 +140,12 @@ _description_
           - Hub2
           - Hub3
 ```
-_**needed permission:**
+**added in version:** x.x (config version x.x) \
+**needed permission:**
 bungeechat._<br>
-description
+_description_
+<h2>HelpOp</h2>
+
 ```yaml
     HelpOp:
       enabled: true
@@ -125,28 +154,38 @@ description
         - helpme
 ```
 _description_
+<h2>Ignoring</h2>
+
 ```yaml
     Ignoring:
       enabled: true
       aliases: []
 ```
 _description_
+<h2>JoinMessage</h2>
+
 ```yaml
     JoinMessage:
       enabled: true
 ```
 _description_
+<h2>LeaveMessage</h2>
+
 ```yaml
     LeaveMessage:
       enabled: true
 ```
 _description_
+<h2>LocalChat</h2>
+
 ```yaml
     LocalChat:
       enabled: true
       passToClientServer: false
 ```
 _description_
+<h2>Messenger</h2>
+
 ```yaml
     Messenger:
       enabled: true
@@ -164,6 +203,8 @@ _description_
           - mtoggle
 ```
 _description_
+<h2>MOTD</h2>
+
 ```yaml
     MOTD:
       enabled: true
@@ -174,6 +215,8 @@ _description_
         - "&6Color&4codes &land &r&0Formats &mtoo!"
 ```
 _description_
+<h2>Muting</h2>
+
 ```yaml
     Muting:
       enabled: true
@@ -199,16 +242,22 @@ _description_
       ignoreBukkitLocalChat: false
       disableWithOtherMutePlugins: true
 ```
-_**needed permission:**
-bungeechat._<br>
-description
-```
+**added in version:** x.x (config version x.x) \
+**needed permission:**
+bungeechat.<br>
+_description_
+<h2>ServerSwitchMessages</h2>
+
+```YAML
     ServerSwitchMessages:
       enabled: true
 ```
-_**needed permission:**
-bungeechat._<br>
-description
+**added in version:** x.x (config version x.x) \
+**needed permission:**
+bungeechat.<br>
+_description_
+<h2>Spy</h2>
+
 ```yaml
     Spy:
       enabled: true
@@ -219,6 +268,8 @@ description
         - lspy
 ```
 _description_
+<h2>StaffChat</h2>
+
 ```yaml
     StaffChat:
       enabled: true
@@ -228,29 +279,39 @@ _description_
         - s
         - schat
 ```
-_**needed permission:**
-bungeechat._<br>
-description
+**added in version:** x.x (config version x.x) \
+**needed permission:**
+bungeechat.<br>
+_description_
+<h2>TabCompletion</h2>
+
 ```yaml
     TabCompletion:
       enabled: true
 ```
 _description_
+<h2>Vanish</h2>
+
 ```yaml
     Vanish:
       enabled: true
       aliases:
         - bhide```
 ```
-_**needed permission:**
-bungeechat._<br>
-description
+**added in version:** x.x (config version x.x) \
+**needed permission:**
+bungeechat.<br>
+_description_
+<h2>VersionChecker</h2>
+
 ```yaml
     VersionChecker:
       enabled: true
       checkOnAdminLogin: true
 ```
 _description_
+<h2>WelcomeMessage</h2>
+
 ```yaml
     WelcomeMessage:
       enabled: true
@@ -261,6 +322,8 @@ _description_
         - "&6Color&4codes &land &r&0Formats &mtoo!"
 ```
 _description_
+<h2>PermissionsManager</h2>
+
 ```yaml
   PermissionsManager:
     defaultPrefix: "&7[Member]"
