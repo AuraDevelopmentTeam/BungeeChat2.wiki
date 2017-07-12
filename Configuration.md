@@ -86,9 +86,8 @@ More details about text patterns research can be found <a href=''>here</a>_
        - "Message 2\nwith newline!"
        - "&6Message 3 &lwith &4colors &band &r&0Formats &mtoo!"
 ```
-_The plugin will broadcast messages defined under ```messages:```\
-The order of the broadcasted messages can be defioned for successive or random rotation with ```random:```
-The ```interval``` defines the frequency of broadcasting in seconds_
+_The plugin broadcasts messages defined under ```messages:```automatically in a frequency defined by ```interval:``` in seconds\
+The order of the broadcasted messages can be defined for successive or random rotation with ```random:```
 <h2>ChatLock</h2>
 
 ```yaml
@@ -98,6 +97,9 @@ The ```interval``` defines the frequency of broadcasting in seconds_
       aliases:
         - lockchat
 ```
+**added in version:** x.x (config version x.x) \
+**needed permission:**
+```bungeechat.command.chatlock```	for execution\
 _description_
 <h2>ChatLogging</h2>
 
@@ -109,6 +111,7 @@ _description_
       file: true
       logFile: "logs/%year%-%month%-%day%-chat.log"
 ```
+**added in version:** x.x (config version x.x) \
 _description_
 <h2>ClearChat</h2>
 
@@ -120,6 +123,7 @@ _description_
         - cc
         - chatclear
 ```
+**added in version:** x.x (config version x.x) \
 _description_
 <h2>GlobalChat</h2>
 
@@ -153,6 +157,7 @@ _description_
         - ahelp
         - helpme
 ```
+**added in version:** x.x (config version x.x) \
 _description_
 <h2>Ignoring</h2>
 
