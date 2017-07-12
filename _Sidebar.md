@@ -4,6 +4,7 @@
 * [[Placeholders]]
 * [[Permissions]]
 * [[Commands]]
+* [[Configuration]]
 
 ***
 
