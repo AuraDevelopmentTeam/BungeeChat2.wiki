@@ -9,6 +9,9 @@ Settings:
    Modules:
 ```
 The header, any functionality of BC is grouped into modules, which  can generally be enabled or disabled
+
+
+
 ```yaml
   Alert:
     enabled: true
@@ -21,21 +24,25 @@ The header, any functionality of BC is grouped into modules, which  can generall
 **needed permission:** bungeechat.command.alert<br>
 _An alert is a message broadcasted to any connected node, almost same function as bungee vanilla style alerting. Aliases for executing the command can be defined._
 
-```
+
+
+```yaml
     AntiAdvertising:
       enabled: true
       whitelisted:
         - www.google.com
 ```
-_description_
-```
+**needed permission:** bungeechat.<br>
+_An alert is a message broadcasted to any connected node, almost same function as bungee vanilla style alerting. Aliases for executing the command can be defined._
+
+```yaml
     AntiDuplication:
       enabled: true
       checkPastMessages: 5
 ```
 **needed permission:**
 bungeechat.chat.bypass.antiduplicate<br>
-```
+```yaml
     AntiSwear:
       enabled: true
       freeMatching: false
@@ -51,7 +58,7 @@ bungeechat.chat.bypass.antiduplicate<br>
 _**needed permission:**
 bungeechat._<br>
 description
-```
+```yaml
     AutoBroadcast:
       enabled: false
       random: false
@@ -62,7 +69,7 @@ description
        - "&6Message 3 &lwith &4colors &band &r&0Formats &mtoo!"
 ```
 _description_
-```
+```yaml
     ChatLock:
       enabled: true
       emptyLinesOnClear: 20
@@ -70,7 +77,7 @@ _description_
         - lockchat
 ```
 _description_
-```
+```yaml
     ChatLogging:
       enabled: true
       privateMessages: true
@@ -79,7 +86,7 @@ _description_
       logFile: "logs/%year%-%month%-%day%-chat.log"
 ```
 _description_
-```
+```yaml
     ClearChat:
       enabled: true
       emptyLines: 20
@@ -88,7 +95,7 @@ _description_
         - chatclear
 ```
 _description_
-```
+```yaml
     GlobalChat:
       enabled: true
       passToClientServer: false
@@ -108,7 +115,7 @@ _description_
 _**needed permission:**
 bungeechat._<br>
 description
-```
+```yaml
     HelpOp:
       enabled: true
       aliases:
@@ -116,29 +123,29 @@ description
         - helpme
 ```
 _description_
-```
+```yaml
     Ignoring:
       enabled: true
       aliases: []
 ```
 _description_
-```
+```yaml
     JoinMessage:
       enabled: true
 ```
 _description_
-```
+```yaml
     LeaveMessage:
       enabled: true
 ```
 _description_
-```
+```yaml
     LocalChat:
       enabled: true
       passToClientServer: false
 ```
 _description_
-```
+```yaml
     Messenger:
       enabled: true
       filterMessages: false
@@ -155,7 +162,7 @@ _description_
           - mtoggle
 ```
 _description_
-```
+```yaml
     MOTD:
       enabled: true
       message:
@@ -165,7 +172,7 @@ _description_
         - "&6Color&4codes &land &r&0Formats &mtoo!"
 ```
 _description_
-```
+```yaml
     Muting:
       enabled: true
       aliases:
@@ -189,14 +196,14 @@ _description_
         - r
       ignoreBukkitLocalChat: false
       disableWithOtherMutePlugins: true
-```
+```yaml
 _**needed permission:**
 bungeechat._<br>
 description
 ```
     ServerSwitchMessages:
       enabled: true
-```
+```yaml
 _**needed permission:**
 bungeechat._<br>
 description
@@ -210,7 +217,7 @@ description
         - lspy
 ```
 _description_
-```
+```yaml
     StaffChat:
       enabled: true
       passToClientServer: false
@@ -222,12 +229,12 @@ _description_
 _**needed permission:**
 bungeechat._<br>
 description
-```
+```yaml
     TabCompletion:
       enabled: true
 ```
 _description_
-```
+```yaml
     Vanish:
       enabled: true
       aliases:
@@ -236,13 +243,13 @@ _description_
 _**needed permission:**
 bungeechat._<br>
 description
-```
+```yaml
     VersionChecker:
       enabled: true
       checkOnAdminLogin: true
 ```
 _description_
-```
+```yaml
     WelcomeMessage:
       enabled: true
       message:
@@ -252,7 +259,7 @@ _description_
         - "&6Color&4codes &land &r&0Formats &mtoo!"
 ```
 _description_
-```
+```yaml
   PermissionsManager:
     defaultPrefix: "&7[Member]"
     defaultSuffix: "&r"
