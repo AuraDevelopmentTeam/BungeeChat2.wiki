@@ -1,64 +1,424 @@
-## How to set permissions
+```config.yml```
 
-If you do not have a permissions plugin installed you may add permissions to players by editing the `config.yml` of your BungeeCord server. In here you will find a `permissions` section and a `groups` section. The so called `default` group that is listed under `permissions` is the group given to all players without a specified group in the `groups` section. You simply need to add the permission you want to the list of permissions. The same goes for other groups. You can create groups by adding a new key to the `perissions` section and naming it after the group you want. If this is done you simply need to add the player to the group by adding the username of this player to the `groups` section as a key and then add the group as a list (like you add permissions to a group in the `permissions` section).
+```Version: 10.0```
 
-If you actually do have a permissions plugin installed, then please follow the instructions of that plugin to add the permissions to groups or players. Examples of BungeeCord permission plugins are: [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/), [BungeePerms](https://www.spigotmc.org/resources/bungeeperms.25/) & [PowerfulPerms](https://www.spigotmc.org/resources/powerfulperms.8143/).
+Please do not change anything here without having a deeper understanding}
+Please keep in mind all defined aliases in this ```config.yml``` will block MC command on the local server nodes
+```yaml
+Settings:
+  Modules:
+```
+The header, any functionality of BC is grouped into modules, which  can generally be enabled or disabled
 
-## List of permissions for Bungee Chat 2
 
-### Administrative Commands
+<h2>Alert</h2>
 
-| Permission | Description |
-|---|---|
-| `bungeechat.admin.reload` | Grants permissions for the `/bungeechat reload` command. |
-| `bungeechat.admin.setprefix` | Grants permissions for the `/bungeechat setprefix` command. |
-| `bungeechat.admin.setsuffix` | Grants permissions for the `/bungeechat setsuffix` command. |
-| `bungeechat.admin.checkversion` | When a new version is available all players with this permission get a notification message. |
-| `bungeechat.admin.modules` | Grants permissions for the `/bungeechat modules` command. |
+```yaml
+  Alert:
+      enabled: true
+      aliases:
+        - broadcast
+        - bc
+        - balert
+        - bbc
+```
+**added in version:** x.x (config version x.x)
 
-### Normal Commands
+Needed Permission | Description
+---|---
+```bungeechat.command.alert``` |for execution
 
-| Permission | Description |
-|---|---|
-| `bungeechat.command.alert` | Grants permissions for the `/alert` command. |
-| `bungeechat.command.global` | Grants permissions for the `/global` command. |
-| `bungeechat.command.global.toggle` | Grants permissions to toggle Global chat using the `/global` command. |
-| `bungeechat.command.staffchat` | Grants permissions for the `/staffchat` command. |
-| `bungeechat.command.staffchat.view` | Grants permissions to view StaffChat messages. |
-| `bungeechat.command.helpop` | Grants permissions for the `/helpop` command. |
-| `bungeechat.command.helpop.view` | Grants permissions to view HelpOp messages. |
-| `bungeechat.command.ignore` | Grants permissions for the `/ignore` command. |
-| `bungeechat.command.msg` | Grants permissions for the `/msg` and `/reply` command. |
-| `bungeechat.command.toggle` | Grants permissions for the `/msgtoggle` command. |
-| `bungeechat.command.mute` | Grants permissions for the `/mute` command. |
-| `bungeechat.command.tempmute` | Grants permissions for the `/tempmute` command. |
-| `bungeechat.command.unmute` | Grants permissions for the `/unmute` command. |
-| `bungeechat.command.vanish` | Grants permissions for the `/bvanish` command. |
-| `bungeechat.command.vanish.view` | Grants permissions to 'see' vanished players. |
-| `bungeechat.command.socialspy` | Grants permissions for the `/socialspy` command. |
-| `bungeechat.command.localspy` | Grants permissions for the `/localspy` command. |
-| `bungeechat.command.chatlock` | Grants permissions for the `/lockchat` command. |
-| `bungeechat.command.clearchat` | Grants permissions for the `/clearchat` command. |
+_An alert is a message broadcasted to any connected node, almost same function as bungee vanilla style alerting. Aliases for executing the command can be defined._
 
-### Events
 
-| Permission | Description |
-|---|---|
-| `bungeechat.message.join` | When given to a player, the server will display a message when they join. |
-| `bungeechat.message.leave` | When given to a player, the server will display a message when they leave. |
-| `bungeechat.message.switch` | When given to a player, the server will display a message when they switch from server. |
-| `bungeechat.message.motd` | When given to a player, the player will get the MOTD message on join. | 
+<h2>AntiAdvertising</h2>
 
-### Chat
+```yaml
+    AntiAdvertising:
+      enabled: true
+      whitelisted:
+        - www.google.com
+```
+**added in version:** x.x (config version x.x)
 
-| Permission | Description |
-|---|---|
-| `bungeechat.chat.color.<color name>` | Grants permission to use [color codes](http://minecraft.gamepedia.com/Formatting_codes). |
-| `bungeechat.chat.format.<format name>` | Grants permission to use [format codes](http://minecraft.gamepedia.com/Formatting_codes). |
-| `bungeechat.chat.bypass.antiadvertisement` | Allows users to bypass the Anti-Advertisement Filter. |
-| `bungeechat.chat.bypass.antiswear` | Allows users to bypass the Anti-Swear Filter. |
-| `bungeechat.chat.bypass.antiduplicate` | Allows users to bypass the Anti-Duplicate Filter. |
-| `bungeechat.chat.bypass.toggle` | Allows you to message users even if they have toggle messenger. |
-| `bungeechat.chat.bypass.chatlock` | Allows you to talk when the chat is locked. |
-| `bungeechat.chat.bypass.ignore` | Allows you to message users even if they have ignored you. |
-| `bungeechat.chat.tabcomplete` | Allows you to use tabcomplete. |
+Needed Permission | Description 
+---|---
+```bungeechat.chat.bypass.antiadvertisement```|	for bypassing
+
+_Any type of chat will be checked for certain patterns and filtered out if tested positive against advertisement.\
+Exceptions can be defined with the option ```Whitelisted```._
+
+<h2>AntiDuplication</h2>
+
+```yaml
+    AntiDuplication:
+      enabled: true
+      checkPastMessages: 5
+```
+**added in version:** x.x (config version x.x)
+
+Needed Permission | Description 
+---|---
+```bungeechat.chat.bypass.antiduplicate```	|for bypassing
+
+_Any type of chatmessage will checked for a repetition within a defined amount of last messages by the same user defined by ```checkPastMessages``` ._
+<h2>AntiSwear</h2>
+
+```yaml
+    AntiSwear:
+      enabled: true
+      freeMatching: false
+      leetSpeak: false
+      ignoreSpaces: false
+      ignoreDuplicateLetters: false
+      words:
+        - fuck
+        - kut
+        - tyfus
+      replacement: "****"
+```
+**added in version:** x.x (config version x.x)
+
+Needed Permission | Description 
+---|---
+```bungeechat.chat.bypass.antiswear``` |for bypassing
+
+_Any type of chat will be checked for excluded words and filtered out if tested positive against the excluded-words- list  defined by the option ```messages:```  \
+The  procedures ```freeMatching``` ```leetSpeak``` ```ignoreSpaces``` ```ignoreDuplicateLetters``` can be enabled to detect those unwanted words sligthly changed.\
+More details about text patterns research can be found <a href=''>here</a>_
+<h2>AutoBroadcast</h2>
+
+```yaml
+    AutoBroadcast:
+      enabled: false
+      random: false
+      interval: 20
+      messages:
+       - "Message 1"
+       - "Message 2\nwith newline!"
+       - "&6Message 3 &lwith &4colors &band &r&0Formats &mtoo!"
+```
+_The plugin broadcasts messages defined under ```messages:```automatically in a frequency defined by ```interval:``` in seconds.\
+The order of the broadcasted messages can be defined for successive or random rotation with ```random:```_
+<h2>ChatLock</h2>
+
+```yaml
+    ChatLock:
+      enabled: true
+      emptyLinesOnClear: 20
+      aliases:
+        - lockchat
+```
+**added in version:** x.x (config version x.x)
+
+Needed Permission | Description 
+---|---
+```bungeechat.command.chatlock```|	for execution
+```bungeechat.chat.bypass.chatlock```| for bypassing the chat lock
+
+_the entire public chat (Local,Global,Staff) can be locked out by executing the chatlock command._\
+```diff
+-emptyLinesOnClear
+```
+
+<h2>ChatLogging</h2>
+
+```yaml
+    ChatLogging:
+      enabled: true
+      privateMessages: true
+      console: true
+      file: true
+      logFile: "logs/%year%-%month%-%day%-chat.log"
+```
+**added in version:** x.x (config version x.x)
+_This features logs any chat input generated by users (this includes commands as well if ```console: true```)  into a file defined by ```logFile:``` and ```file: true```. If private message investigations are not needed they can be switched off with ```privateMessages: false```._
+<h2>ClearChat</h2>
+
+```yaml
+    ClearChat:
+      enabled: true
+      emptyLines: 20
+      aliases:
+        - cc
+        - chatclear
+```
+**added in version:** x.x (config version x.x)
+
+Needed Permission | Description 
+---|---
+```bungeechat.command.clearchat```	|for execution
+
+_Staff can clear public chats for a amount of lines defined with ```empyLines:```. The used command alias can be defined with ```aliases:```_
+<h2>GlobalChat</h2>
+
+```yaml
+    GlobalChat:
+      enabled: true
+      passToClientServer: false
+      aliases:
+        - g
+      default: false
+      symbol:
+        enabled: false
+        symbol: "!"
+      serverList:
+        enabled: false
+        list:
+          - Hub1
+          - Hub2
+          - Hub3
+```
+**added in version:** x.x (config version x.x)
+
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+
+_description_
+
+<h2>HelpOp</h2>
+
+```yaml
+    HelpOp:
+      enabled: true
+      aliases:
+        - ahelp
+        - helpme
+```
+**added in version:** x.x (config version x.x)
+
+Needed Permission | Description 
+---|---
+```bungeechat.command.helpop.view``` |for execution
+```bungeechat.command.helpop.view``` |for receiving helpop messages
+
+_Players can ask for help by the staff. Messages initiated by that command are marked and will only be received from players having the certain right. Command can be modified by ```aliases:```._
+<h2>Ignoring</h2>
+
+```yaml
+    Ignoring:
+      enabled: true
+      aliases: []
+```
+**added in version:** x.x (config version x.x)
+
+Needed Permission | Description 
+---|---
+```bungeechat.command.ignore``` |for execution
+```bungeechat.chat.bypass.ignore	``` |for bypassing
+
+_Ignores any kind of chat message from any player, but the whitelisted. Command can be modified by ```aliases:```._
+<h2>JoinMessage</h2>
+
+```yaml
+    JoinMessage:
+      enabled: true
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.message.join``` |for announcement triggering
+_Players will be announced on Join if having the needed permission_
+<h2>LeaveMessage</h2>
+
+```yaml
+    LeaveMessage:
+      enabled: true
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+
+_Players will be bid farewell on leave if having the needed permission_3eqw
+<h2>LocalChat</h2>
+
+```yaml
+    LocalChat:
+      enabled: true
+      passToClientServer: false
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+_description_
+<h2>Messenger</h2>
+
+```yaml
+    Messenger:
+      enabled: true
+      filterMessages: false
+      aliases:
+        message:
+          - msg
+          - tell
+          - m
+          - w
+          - whisper
+        reply:
+          - r
+        msgtoggle:
+          - mtoggle
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+_description_
+<h2>MOTD</h2>
+
+```yaml
+    MOTD:
+      enabled: true
+      message:
+        - "This is line 1"
+        - "This is line 2"
+        - "Placeholders do work in here %name%"
+        - "&6Color&4codes &land &r&0Formats &mtoo!"
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+_description_
+<h2>Muting</h2>
+
+```yaml
+    Muting:
+      enabled: true
+      aliases:
+        mute:
+          - silence
+        unmute:
+          - unsilence
+        tempmute:
+          - tempsilence
+      blockedcommands:
+        - message
+        - msg
+        - whisper
+        - m
+        - tell
+        - t
+        - w
+        - global
+        - g
+        - reply
+        - r
+      ignoreBukkitLocalChat: false
+      disableWithOtherMutePlugins: true
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+_description_
+<h2>ServerSwitchMessages</h2>
+
+```YAML
+    ServerSwitchMessages:
+      enabled: true
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+_description_
+<h2>Spy</h2>
+
+```yaml
+    Spy:
+      enabled: true
+      aliases:
+        socialspy:
+        - sspy
+        localspy:
+        - lspy
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+_description_
+<h2>StaffChat</h2>
+
+```yaml
+    StaffChat:
+      enabled: true
+      passToClientServer: false
+      aliases:
+        - sc
+        - s
+        - schat
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution_description_
+<h2>TabCompletion</h2>
+
+```yaml
+    TabCompletion:
+      enabled: true
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+_description_
+<h2>Vanish</h2>
+
+```yaml
+    Vanish:
+      enabled: true
+      aliases:
+        - bhide```
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+_description_
+<h2>VersionChecker</h2>
+
+```yaml
+    VersionChecker:
+      enabled: true
+      checkOnAdminLogin: true
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+_description_
+<h2>WelcomeMessage</h2>
+
+```yaml
+    WelcomeMessage:
+      enabled: true
+      message:
+        - "This is line 1"
+        - "This is line 2"
+        - "Placeholders do work in here %name%"
+        - "&6Color&4codes &land &r&0Formats &mtoo!"
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution
+<h2>PermissionsManager</h2>
+
+```yaml
+  PermissionsManager:
+    defaultPrefix: "&7[Member]"
+    defaultSuffix: "&r"
+```
+**added in version:** x.x (config version x.x)
+Needed Permission | Description 
+---|---
+```bungeechat.``` |for execution_
+_If a PermissionsManager is used it can defined here. the Supported PermissionsManager are:_
+[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)``` PermissionsManager: LUCKPERMS```, [BungeePerms](https://www.spigotmc.org/resources/bungeeperms.25/) ```PermissionsManager: BUNGEEPERMS``` & [PowerfulPerms](https://www.spigotmc.org/resources/powerfulperms.8143/) ```PermissionsManager: POWERFULPERMS```\
+If ```PermissionsManager: ``` left empty no PermissionsManager will be used.
