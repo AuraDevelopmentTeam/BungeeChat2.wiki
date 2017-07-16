@@ -1,15 +1,15 @@
-```config.yml```
+**_config.yml_** 
 
-```Version: 10.0```
 
-Please do not change anything here without having a deeper understanding}
-Please keep in mind all defined aliases in this ```config.yml``` will block MC command on the local server nodes
+
 ```yaml
+Version: 10.0
 Settings:
   Modules:
 ```
-The header, any functionality of BC is grouped into modules, which  can generally be enabled or disabled
-
+The header. Any functionality of BungeeChat is grouped into modules, which  can generally be enabled or disabled
+Please do not change anything on the  ```Version:``` unless you are having a deeper understanding.
+Please keep in mind all defined command aliases in this **_config.yml_**  might block local MC command calls on the local server nodes with the same command call.
 
 <h2>Alert</h2>
 
@@ -149,7 +149,7 @@ Needed Permission | Description
 ---|---
 ```bungeechat.command.clearchat```	|for execution
 
-_Staff can clear public chats for a amount of lines defined with ```empyLines:```. The used command alias can be defined with ```aliases:```_
+_Staff can clear public chats for an amount of lines defined with ```empyLines:```. The used command alias can be defined with ```aliases:```_
 <h2>GlobalChat</h2>
 
 ```yaml
@@ -219,7 +219,8 @@ _Ignores any kind of chat message from any player, but the whitelisted. Command 
 Needed Permission | Description 
 ---|---
 ```bungeechat.message.join``` |for announcement triggering
-_Players will be announced on Join if having the needed permission_
+
+_Players will be announced on Join if having the needed permission._
 <h2>LeaveMessage</h2>
 
 ```yaml
@@ -231,7 +232,7 @@ Needed Permission | Description
 ---|---
 ```bungeechat.``` |for execution
 
-_Players will be bid farewell on leave if having the needed permission_3eqw
+_Players will be bid farewell on leave if having the needed permission_
 <h2>LocalChat</h2>
 
 ```yaml
@@ -240,10 +241,8 @@ _Players will be bid farewell on leave if having the needed permission_3eqw
       passToClientServer: false
 ```
 **added in version:** x.x (config version x.x)
-Needed Permission | Description 
----|---
-```bungeechat.``` |for execution
-_description_
+_Chat messages will be only delivered to players connected to the same servers as the message sender.
+If ```passToClientServer: true``` is set, the message will be delivered to the local server for furtehr processing._
 <h2>Messenger</h2>
 
 ```yaml
@@ -265,7 +264,9 @@ _description_
 **added in version:** x.x (config version x.x)
 Needed Permission | Description 
 ---|---
-```bungeechat.``` |for execution
+```bungeechat.command.msg``` |for execution
+```bungeechat.command.toggle```| for toggling btw localchat and messaging
+
 _description_
 <h2>MOTD</h2>
 
@@ -322,10 +323,10 @@ _description_
       enabled: true
 ```
 **added in version:** x.x (config version x.x)
-Needed Permission | Description 
+Needed Permission | Description
 ---|---
-```bungeechat.``` |for execution
-_description_
+```bungeechat.message.switch	``` |for execution
+_Players server switch will be announced  if having the needed permissions._
 <h2>Spy</h2>
 
 ```yaml
@@ -420,5 +421,7 @@ Needed Permission | Description
 ---|---
 ```bungeechat.``` |for execution_
 _If a PermissionsManager is used it can defined here. the Supported PermissionsManager are:_
-[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)``` PermissionsManager: LUCKPERMS```, [BungeePerms](https://www.spigotmc.org/resources/bungeeperms.25/) ```PermissionsManager: BUNGEEPERMS``` & [PowerfulPerms](https://www.spigotmc.org/resources/powerfulperms.8143/) ```PermissionsManager: POWERFULPERMS```\
-If ```PermissionsManager: ``` left empty no PermissionsManager will be used.
++ [LuckPerms:](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)``` PermissionsManager: LUCKPERMS```
++  [BungeePerms:](https://www.spigotmc.org/resources/bungeeperms.25/) ```PermissionsManager: BUNGEEPERMS```
++  [PowerfulPerms:](https://www.spigotmc.org/resources/powerfulperms.8143/) ```PermissionsManager: POWERFULPERMS```
++  If no PermissionsManager will be used: ```PermissionsManager: ``` 
