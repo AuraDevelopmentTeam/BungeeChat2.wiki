@@ -22,6 +22,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%ping%` - Returns the current ping in ms of the player.  
 `%uuid%` - Returns the UUID of the player.  
 `%servername%` - Returns the name of the server that the player is on.  
+`%serveralias%` - Returns the aliased name of the server that the player is on.  
 `%serverip%` - Returns the IP of the server that the player is on.  
 `%muted_until%` - Returns the timestamp of when the player will be unmuted (if they are muted).  
 `%server_online%` - Return the amount of players on the player's server.  
@@ -36,6 +37,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%sender_ping%` - Returns the current ping in ms of the sender.  
 `%sender_uuid%` - Returns the UUID of the sender.  
 `%sender_servername%` - Returns the name of the server that the sender is on.  
+`%sender_serveralias%` - Returns the aliased name of the server that the sender is on.  
 `%sender_serverip%` - Returns the IP of the server that the sender is on.  
 `%sender_muted_until%` - Returns the timestamp of when the sender will be unmuted (if they are muted).  
 `%sender_server_online%` - Return the amount of players on the sender's server.  
@@ -48,6 +50,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%target_ping%` - Returns the current ping in ms of the target.  
 `%target_uuid%` - Returns the UUID of the target.  
 `%target_servername%` - Returns the name of the server that the target is on.  
+`%sender_serveralias%` - Returns the aliased name of the server that the target is on.  
 `%target_serverip%` - Returns the IP of the server that the target is on.  
 `%target_muted_until%` - Returns the timestamp of when the target will be unmuted (if they are muted).  
 `%target_server_online%` - Return the amount of players on the target's server.  
