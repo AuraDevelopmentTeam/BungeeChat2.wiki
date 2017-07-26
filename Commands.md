@@ -19,7 +19,7 @@ _(Commands entered on the console do not require the slash)_
 | [global](#global) | `/global [message]` | `bungeechat.command.global` | :heavy_check_mark: |
 | [staffchat](#staffchat) | `/staffchat [message]` | `bungeechat.command.staffchat` | :heavy_check_mark: |
 | [helpop](#helpop) | `/helpop [message]` | `bungeechat.command.helpop` | :heavy_check_mark: |
-| [ignore](#ignore) | `/ignore list`<br>`/ignore <add|remove> <player>` | `bungeechat.command.ignore` | :x: |
+| [ignore](#ignore) | `/ignore list`<br>`/ignore <add\|remove> <player>` | `bungeechat.command.ignore` | :x: |
 | [msg](#msg) | `/msg [player] <message>` | `bungeechat.command.msg`  | :heavy_check_mark: |
 | [reply](#reply) | `/reply <message>` | `bungeechat.command.msg` | :heavy_check_mark: |
 | [mute](#mute) | `/mute <player>` | `bungeechat.command.mute` | :heavy_check_mark: |
