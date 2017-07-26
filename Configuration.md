@@ -206,8 +206,6 @@ _Players will be announced on Join if having the needed permission._
 ```
 **added in version:** before 2.0
 
-```bungeechat.message.leave	``` |for execution
-
 _Players will be bid farewell on leave if having the needed permission_
 <h2>LocalChat</h2>
 
@@ -253,7 +251,6 @@ _Messenger messages are private messages transmitted to a certain player. ```fil
 ```
 **added in version:** 2.1.0 (config version 10.0)
 
-```bungeechat.message.motd``` |for MOTD message(s) delivery
 _This function can be used to send message(s) to a player joining into the network._
 <h2>Muting</h2>
 
@@ -298,8 +295,6 @@ _Bad or annoying players can be made silent with that commands. ```blockedcomman
 ```
 **added in version:** before 2.0
 
-```bungeechat.message.switch	``` |for execution
-
 _Players server switch will be announced  if having the needed permissions._
 <h2>Spy</h2>
 
@@ -313,9 +308,6 @@ _Players server switch will be announced  if having the needed permissions._
         - lspy
 ```
 **added in version:** before 2.0
-
-```bungeechat.command.socialspy	``` |for execution
-```bungeechat.command.localspy	``` |for execution
 
 _This feature shifts a player having the needed right into the position to intercept any delivered private message if socialspy is used or only to the current connected server by using localspy ._
 <h2>StaffChat</h2>
@@ -331,9 +323,6 @@ _This feature shifts a player having the needed right into the position to inter
 ```
 **added in version:** before 2.0
 
-```bungeechat.command.staffchat	``` |for execution
-```bungeechat.command.staffchat.view	``` |for receiving
-
 _Delivers group messages to any player in the entire bungeecord network having the needed permission to receive. ```passToClientServer:``` defines if the StaffChat messages will be delivered to the local server nodes.```allias:``` defines the commands aliases to execute GlobalChat_
 <h2>TabCompletion</h2>
 
@@ -343,7 +332,6 @@ _Delivers group messages to any player in the entire bungeecord network having t
 ```
 **added in version:** before 2.0
 
-```bungeechat.chat.tabcomplete	``` |for execution
 
 _Completes commands by pressing the [TAB] key like minecraft ingame chat or bash shell_
 <h2>Vanish</h2>
@@ -355,8 +343,7 @@ _Completes commands by pressing the [TAB] key like minecraft ingame chat or bash
         - bhide
 ```
 **added in version:** before 2.0
-```bungeechat.command.vanish``` |for execution
-```bungeechat.command.vanish.view``` |for still receiving vanished players' messages
+
 
 _Players can hide their messages to other players, but to considered players._
 <h2>VersionChecker</h2>
@@ -367,8 +354,6 @@ _Players can hide their messages to other players, but to considered players._
       checkOnAdminLogin: true
 ```
 **added in version:** before< 2
-
-```bungeechat.admin.checkversion	``` |for execution
 
 _This module will check for a new BungeeChat plugin version and will hint to that new version if available._
 <h2>WelcomeMessage</h2>
