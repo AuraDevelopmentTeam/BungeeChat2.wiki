@@ -16,11 +16,3 @@
 * [[Console-commando's]]
 
 ***
-
-**Schnelle Navigation (DE)**
-* [[Updaten von Bungee Chat 1]]
-* [[Module]]
-* [[Platzhalter]]
-* [[Berechtigungen]]
-
-***
