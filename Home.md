@@ -5,11 +5,3 @@
 * [[Placeholders]]
 * [[Permissions]]
 * [[Commands]]
-
-### Nederlands? Klik één van de links hieronder voor Nederlandstalige versies:
-
-* [[Updaten van Bungee Chat 1]]
-* [[Onderdelen]]
-* [[Plaatsvervangers]]
-* [[Permissies]]
-* [[Console-commando's]]
