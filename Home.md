@@ -13,10 +13,3 @@
 * [[Plaatsvervangers]]
 * [[Permissies]]
 * [[Console-commando's]]
-
-### Deutsch? Klicke auf die folgenden Links, um zur Deutschen Version zu kommen:
-
-* [[Updaten von Bungee Chat 1]]
-* [[Module]]
-* [[Platzhalter]]
-* [[Berechtigungen]]
