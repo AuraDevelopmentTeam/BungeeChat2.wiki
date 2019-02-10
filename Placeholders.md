@@ -17,6 +17,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%name%` - Returns the name of the player.  
 `%displayname%` - Returns the displayname of the player.  
 `%fullname%` - Returns `%prefix%%name%%suffix%` of the player.  
+`%fulldisplayname%` - Returns `%prefix%%displayname%%suffix%` of the player. *(Only available in the development version!)*  
 `%prefix%` - Returns the prefix of the player.  
 `%suffix%` - Returns the suffix of the player.  
 `%ping%` - Returns the current ping in ms of the player.  
@@ -31,7 +32,8 @@ Placeholders are strings that you can add into the message to say where for exam
 
 `%sender_name%` - Returns the name of the sender.  
 `%sender_displayname%` - Returns the displayname of the sender.   
-`%sender_fullname%` - Returns `%sender_prefix%%sender_name%%sender_suffix%` of the sender.   
+`%sender_fullname%` - Returns `%sender_prefix%%sender_name%%sender_suffix%` of the sender.  
+`%sender_fulldisplayname%` - Returns `%sender_prefix%%sender_displayname%%sender_suffix%` of the sender. *(Only available in the development version!)*  
 `%sender_prefix%` - Returns the prefix of the sender.  
 `%sender_suffix%` - Returns the suffix of the sender.  
 `%sender_ping%` - Returns the current ping in ms of the sender.  
@@ -45,6 +47,7 @@ Placeholders are strings that you can add into the message to say where for exam
 `%target_name%` - Returns the name of the target.  
 `%target_displayname%` - Returns the displayname of the target.  
 `%target_fullname%` - Returns `%target_prefix%%target_name%%target_suffix%` of the target.  
+`%target_fulldisplayname%` - Returns `%target_prefix%%target_displayname%%target_suffix%` of the target. *(Only available in the development version!)*  
 `%target_prefix%` - Returns the prefix of the target.  
 `%target_suffix%` - Returns the suffix of the target.  
 `%target_ping%` - Returns the current ping in ms of the target.  
