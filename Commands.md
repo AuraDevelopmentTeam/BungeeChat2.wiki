@@ -17,6 +17,8 @@ _(Commands entered on the console do not require the slash)_
 | [modules](#modules) | `/bungeechat modules` | `bungeechat.command.modules` | :heavy_check_mark: |
 | [alert](#alert) | `/alert <message>` | `bungeechat.command.alert` | :heavy_check_mark: |
 | [global](#global) | `/global [message]` | `bungeechat.command.global` | :heavy_check_mark: |
+| [local](#local) | `/local [message]` | `bungeechat.command.local` | :x: |
+| [localto](#localto) | `/localto <server> <message>` | `bungeechat.command.localto` | :heavy_check_mark: |
 | [staffchat](#staffchat) | `/staffchat [message]` | `bungeechat.command.staffchat` | :heavy_check_mark: |
 | [helpop](#helpop) | `/helpop <message>` | `bungeechat.command.helpop` | :heavy_check_mark: |
 | [ignore](#ignore) | `/ignore list`<br>`/ignore <add\|remove> <player>` | `bungeechat.command.ignore` | :x: |
@@ -28,8 +30,8 @@ _(Commands entered on the console do not require the slash)_
 | [vanish](#vanish) | `/bvanish` | `bungeechat.command.vanish` | :x: |
 | [socialspy](#socialspy) | `/socialspy` | `bungeechat.command.socialspy`| :x: |
 | [localspy](#localspy) | `/localspy` | `bungeechat.command.localspy` | :x: |
-| [chatlock](#chatlock) | `/chatlock <local\|global> [clear]` | `bungeechat.command.lockchat` | :heavy_check_mark: |
-| [clearchat](#clearchat) | `/clearchat <local\|global>` | `bungeechat.command.clearchat` | :heavy_check_mark: |
+| [chatlock](#chatlock) | `/chatlock <local [world]\|global> [clear]` | `bungeechat.command.lockchat` | :heavy_check_mark: |
+| [clearchat](#clearchat) | `/clearchat <local [world]\|global>` | `bungeechat.command.clearchat` | :heavy_check_mark: |
 
 # Description
 
@@ -43,11 +45,11 @@ This will reload the bungeechat config. Reloading will properly reload the plugi
 
 ## setprefix
 
-This will change the prefix for a player.
+This will change the prefix for a player. Not providing a prefix will remove it.
 
 ## setsuffix
 
-This will change the suffix of a player.
+This will change the suffix of a player. Not providing a suffix will remove it.
 
 ## modules
 
@@ -62,6 +64,17 @@ This will send a broadcast message to all players.
 Sends a message through the global chat.
 
 Typing `/global` with no `message` parameter will toggle Global Chat as your default channel.
+
+## local
+
+Sends a message through the local chat.
+
+Typing `/local` with no `message` parameter will toggle Local Chat as your default channel.
+
+
+## localto
+
+Sends a message through the local chat of the specified server.
 
 ## staffchat
 
