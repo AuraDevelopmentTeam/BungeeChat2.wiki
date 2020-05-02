@@ -64,4 +64,3 @@ If you actually do have a permissions plugin installed, then please follow the i
 | `bungeechat.chat.bypass.toggle` | Allows you to message users even if they have toggled the messenger off. |
 | `bungeechat.chat.bypass.chatlock` | Allows you to talk when the chat is locked. |
 | `bungeechat.chat.bypass.ignore` | Allows you to message users even if they have ignored you. |
-| `bungeechat.chat.tabcomplete` | Allows you to use tabcomplete. |
