@@ -21,9 +21,9 @@ If you actually do have a permissions plugin installed, then please follow the i
 | Permission | Description |
 |---|---|
 | `bungeechat.command.alert` | Grants permissions for the `/alert` command. |
-| `bungeechat.command.global` | Grants permissions for the `/global` command. |
+| `bungeechat.command.global` | Grants permissions for the `/global` command and **to chat in the global chat**. |
 | `bungeechat.command.global.toggle` | Grants permissions to toggle Global chat using the `/global` command. |
-| `bungeechat.command.local` | Grants permissions for the `/local` command. |
+| `bungeechat.command.local` | Grants permissions for the `/local` command and **to chat in the local chat**. |
 | `bungeechat.command.local.toggle` | Grants permissions to toggle Local chat using the `/local` command. |
 | `bungeechat.command.localto` | Grants permissions for the `/localto` command. |
 | `bungeechat.command.staffchat` | Grants permissions for the `/staffchat` command. |
