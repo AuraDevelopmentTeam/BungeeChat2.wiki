@@ -39,7 +39,9 @@ If you actually do have a permissions plugin installed, then please follow the i
 | `bungeechat.command.vanish` | Grants permissions for the `/bvanish` command. |
 | `bungeechat.command.vanish.view` | Grants permissions to 'see' vanished players. |
 | `bungeechat.command.socialspy` | Grants permissions for the `/socialspy` command. |
+| `bungeechat.command.socialspy.exempt` | Prevents you from others being able to socialspy you. |
 | `bungeechat.command.localspy` | Grants permissions for the `/localspy` command. |
+| `bungeechat.command.localspy.exempt` | Prevents you from others being able to localspy you. |
 | `bungeechat.command.chatlock` | Grants permissions for the `/lockchat` command. |
 | `bungeechat.command.clearchat` | Grants permissions for the `/clearchat` command. |
 
@@ -48,8 +50,11 @@ If you actually do have a permissions plugin installed, then please follow the i
 | Permission | Description |
 |---|---|
 | `bungeechat.message.join` | When given to a player, the server will display a message when they join. |
+| `bungeechat.message.join.view` | When given to a player, they will see messages when somebody joins (and has the `bungeechat.message.join` permission). |
 | `bungeechat.message.leave` | When given to a player, the server will display a message when they leave. |
-| `bungeechat.message.switch` | When given to a player, the server will display a message when they switch from server. |
+| `bungeechat.message.leave.view` | When given to a player, they will see messages when somebody leaves (and has the `bungeechat.message.leave` permission). |
+| `bungeechat.message.switch` | When given to a player, the server will display a message when they switch bteween servers. |
+| `bungeechat.message.switch.view` | When given to a player, they will see messages when somebody switches servers (and has the `bungeechat.message.switch` permission). |
 | `bungeechat.message.motd` | When given to a player, the player will get the MOTD message on join. | 
 
 ### Chat
@@ -59,8 +64,10 @@ If you actually do have a permissions plugin installed, then please follow the i
 | `bungeechat.chat.color.<color name>` | Grants permission to use [color codes](http://minecraft.gamepedia.com/Formatting_codes). |
 | `bungeechat.chat.format.<format name>` | Grants permission to use [format codes](http://minecraft.gamepedia.com/Formatting_codes). |
 | `bungeechat.chat.bypass.antiadvertisement` | Allows users to bypass the Anti-Advertisement Filter. |
-| `bungeechat.chat.bypass.antiswear` | Allows users to bypass the Anti-Swear Filter. |
+| `bungeechat.chat.bypass.anticapslock` | Allows users to bypass the Anti-Capslock Filter. |
 | `bungeechat.chat.bypass.antiduplicate` | Allows users to bypass the Anti-Duplicate Filter. |
+| `bungeechat.chat.bypass.antispam` | Allows users to bypass the Anti-Spam Filter. |
+| `bungeechat.chat.bypass.antiswear` | Allows users to bypass the Anti-Swear Filter. |
 | `bungeechat.chat.bypass.toggle` | Allows you to message users even if they have toggled the messenger off. |
 | `bungeechat.chat.bypass.chatlock` | Allows you to talk when the chat is locked. |
 | `bungeechat.chat.bypass.ignore` | Allows you to message users even if they have ignored you. |
