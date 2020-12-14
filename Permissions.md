@@ -21,9 +21,9 @@ If you actually do have a permissions plugin installed, then please follow the i
 | Permission | Description |
 |---|---|
 | `bungeechat.command.alert` | Grants permissions for the `/alert` command. |
-| `bungeechat.command.global` | Grants permissions for the `/global` command and **to chat in the global chat**. |
+| `bungeechat.command.global` | Grants permissions for the `/global` command and **to chat in the global chat**. *(see below as well)* |
 | `bungeechat.command.global.toggle` | Grants permissions to toggle Global chat using the `/global` command. |
-| `bungeechat.command.local` | Grants permissions for the `/local` command and **to chat in the local chat**. |
+| `bungeechat.command.local` | Grants permissions for the `/local` command and **to chat in the local chat**. *(see below as well)* |
 | `bungeechat.command.local.toggle` | Grants permissions to toggle Local chat using the `/local` command. |
 | `bungeechat.command.localto` | Grants permissions for the `/localto` command. |
 | `bungeechat.command.staffchat` | Grants permissions for the `/staffchat` command. |
@@ -61,6 +61,8 @@ If you actually do have a permissions plugin installed, then please follow the i
 
 | Permission | Description |
 |---|---|
+| `bungeechat.command.global` | Grants permissions for the `/global` command and **to chat in the global chat**. *(see above as well)* |
+| `bungeechat.command.local` | Grants permissions for the `/local` command and **to chat in the local chat**. *(see above as well)* |
 | `bungeechat.chat.color.<color name>` | Grants permission to use [color codes](http://minecraft.gamepedia.com/Formatting_codes). |
 | `bungeechat.chat.format.<format name>` | Grants permission to use [format codes](http://minecraft.gamepedia.com/Formatting_codes). |
 | `bungeechat.chat.bypass.antiadvertisement` | Allows users to bypass the Anti-Advertisement Filter. |
